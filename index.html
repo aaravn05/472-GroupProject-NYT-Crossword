@@ -40,29 +40,39 @@
       <p>The New York Times crossword gets harder every day of the week. Monday puzzles are the easiest while Friday and Saturday puzzles are the hardest.</p>
       <p>Over the last 30 years the puzzles at the end of the week always use longer words. Saturday puzzles have the longest words with an average of 5.28 letters each.</p>
     </div>
-    <div class="step active" data-target="histogram-card">
+
+    <div class="step" data-target="histogram-card">
       <span class="step-num">Section 02</span>
       <h3>The Anatomy of Grid Fill</h3>
       <p>Looking at over 780,000 crossword answers from 1993 to 2021 shows how American crosswords are built.</p>
       <p>Four-letter words are the most common and show up over 240,000 times. Five-letter and three-letter words are also very common. Puzzle makers use these short words like glue to connect the longer, special theme words together.</p>
     </div>
-    <div class="step active" data-target="bubble-card">
+
+    <div class="step" data-target="bubble-card">
       <span class="step-num">Section 03</span>
       <h3>The Reign of "Crosswordese"</h3>
       <p>Every top-35 recurring answer across three decades is either three or four letters long, packed with common vowels and consonants like E, R, A, and L.</p>
       <p>Words like ERA (634 appearances), AREA (534), and ERE (510) act as dependable scaffolding. Hover over any bubble to see how clues for the same staple word modernized over time.</p>
     </div>
-    <div class="step active" data-target="scatter-card">
+
+    <div class="step" data-target="scatter-card">
       <span class="step-num">Section 04</span>
       <h3>Shorter Grids, Wordier Clues</h3>
       <p>While average answer length barely shifted from 4.73 to 4.82 letters, the clues themselves transformed dramatically—growing nearly 47% longer from 15.33 characters in 1993 to 22.51 characters in 2021.</p>
       <p>Modern editors replaced terse dictionary synonyms with conversational phrasing, trivia, and pop-culture references.</p>
     </div>
+
+    <div class="step" data-target="crossword-card">
+      <span class="step-num">Section 05 · Interactive Explorer</span>
+      <h3>Culture Mapped to the Grid</h3>
+      <p>Switch decades in the custom crossword grid to watch the puzzle's cultural fingerprint evolve—from 1990s postal codes (RFD) and 2000s news headlines (ELIAN) to 2010s food trends (UMAMI) and 2020s pop culture (INSTA, RBG, EGOT).</p>
+      <p>Click any cell or clue to inspect its historical phrasing, toggle Quiz Mode to test yourself, or click intersecting letters to switch between Across and Down.</p>
+    </div>
   </div>
 
   <!-- Right Column: D3 Visualizations -->
   <div class="vis-grid">
-    <div class="chart-card" id="heatmap-card">
+    <div class="chart-card focused" id="heatmap-card">
       <h4>Mean Answer Length by Weekday &amp; Decade</h4>
       <p class="subtitle">Average character count per answer across puzzle days (1990s–2020s)</p>
       <div id="heatmap-chart"></div>
@@ -85,8 +95,57 @@
       <p class="subtitle">Connected yearly trajectory showing how clues became longer over time</p>
       <div id="scatter-chart"></div>
     </div>
+
+    <!-- Chart 5: Innovative View -->
+    <div class="chart-card chart-card-wide" id="crossword-card">
+      <h4>Interactive Era Crossword Explorer (Innovative View)</h4>
+      <p class="subtitle">Custom intersecting grid pairing timeless staples with each decade's most distinctive cultural answers</p>
+
+      <div class="cw-toolbar">
+        <div class="era-tabs" id="grid-era-tabs">
+          <button class="era-tab active" data-decade="All">All Years</button>
+          <button class="era-tab" data-decade="1990s">1990s</button>
+          <button class="era-tab" data-decade="2000s">2000s</button>
+          <button class="era-tab" data-decade="2010s">2010s</button>
+          <button class="era-tab" data-decade="2020s">2020s</button>
+        </div>
+        <button class="btn-quiz" id="grid-quiz-toggle">Quiz Mode (Hide Letters)</button>
+      </div>
+
+      <div class="cw-legend">
+        <span><span class="cw-legend-swatch sig"></span>Era Signature Word (high relative spike)</span>
+        <span><span class="cw-legend-swatch staple"></span>Timeless Crossword Staple</span>
+      </div>
+
+      <div class="cw-workspace">
+        <div id="crossword-grid-svg"></div>
+        <div>
+          <div id="crossword-inspector" class="cw-inspector"></div>
+          <div class="cw-clue-columns">
+            <div class="cw-clue-col">
+              <h5>Across</h5>
+              <ul id="crossword-clues-across"></ul>
+            </div>
+            <div class="cw-clue-col">
+              <h5>Down</h5>
+              <ul id="crossword-clues-down"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 </div>
+
+<footer class="page-footer">
+  <div>
+    <strong>Data Provenance:</strong> Pre-processed from 781,510 cleaned New York Times crossword clue/answer records (1993–2021) via
+    <a href="https://www.kaggle.com/datasets/darinhawley/new-york-times-crossword-clues-answers-19932021" target="_blank" rel="noopener">Kaggle</a>.
+  </div>
+  <div>
+    <strong>Method Note:</strong> Word and clue lengths serve as structural proxies rather than formal difficulty scores; era grids synthesize interlocking recurring and era-distinctive answers.
+  </div>
+</footer>
 
 <div id="tooltip" class="tooltip"></div>
 
@@ -94,6 +153,7 @@
 <script src="js/histogram.js"></script>
 <script src="js/bubbleChart.js"></script>
 <script src="js/connectedScatter.js"></script>
+<script src="js/crosswordGrid.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>

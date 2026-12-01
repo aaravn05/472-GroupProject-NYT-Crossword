@@ -9,7 +9,6 @@ const DECADE_STOPS = [
 let appData = null;
 let currentDecade = "All";
 
-// Shared tooltip helpers used by all chart modules
 const tooltipEl = d3.select("#tooltip");
 
 window.showTooltip = function (event, html) {
@@ -34,6 +33,8 @@ function updateAllCharts() {
     window.renderBubbleChart(appData.bubbles, currentDecade);
   if (window.renderConnectedScatter)
     window.renderConnectedScatter(appData.yearly, currentDecade);
+  if (window.renderCrosswordGrid)
+    window.renderCrosswordGrid(appData.crosswordGrids, currentDecade);
 }
 
 function setDecadeByIndex(idx) {
@@ -44,10 +45,55 @@ function setDecadeByIndex(idx) {
   updateAllCharts();
 }
 
+window.setDecadeByKey = function (key) {
+  const idx = DECADE_STOPS.findIndex((s) => s.key === key);
+  setDecadeByIndex(idx >= 0 ? idx : 0);
+};
+
+function setupScrollytelling() {
+  const steps = document.querySelectorAll(".step[data-target]");
+  const cards = document.querySelectorAll(".chart-card");
+
+  function activateStep(stepEl) {
+    const targetId = stepEl.getAttribute("data-target");
+    steps.forEach((s) => s.classList.toggle("active", s === stepEl));
+    cards.forEach((c) => c.classList.toggle("focused", c.id === targetId));
+  }
+
+  // Click any story chapter to focus & scroll to its chart
+  steps.forEach((stepEl) => {
+    stepEl.addEventListener("click", () => {
+      activateStep(stepEl);
+      const targetCard = document.getElementById(
+        stepEl.getAttribute("data-target"),
+      );
+      if (targetCard) {
+        targetCard.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    });
+  });
+
+  // Automatically highlight active chapter and chart while scrolling
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            activateStep(entry.target);
+          }
+        });
+      },
+      { rootMargin: "-25% 0px -55% 0px", threshold: 0.1 },
+    );
+    steps.forEach((s) => observer.observe(s));
+  }
+}
+
 d3.json("data/crossword_summary.json")
   .then((data) => {
     appData = data;
     updateAllCharts();
+    setupScrollytelling();
 
     d3.select("#decade-slider").on("input", function () {
       setDecadeByIndex(+this.value);
@@ -55,6 +101,11 @@ d3.json("data/crossword_summary.json")
 
     d3.select("#reset-btn").on("click", () => {
       setDecadeByIndex(0);
+    });
+
+    // Wire decade quick-tabs inside the Crossword Explorer card
+    d3.selectAll(".era-tab").on("click", function () {
+      window.setDecadeByKey(d3.select(this).attr("data-decade"));
     });
   })
   .catch((err) => {
