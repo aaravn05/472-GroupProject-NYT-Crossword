@@ -1,0 +1,5844 @@
+{
+  "meta": {
+    "totalRecords": 473518,
+    "minYear": 1993,
+    "maxYear": 2021,
+    "uniqueWords": 56717
+  },
+  "heatmap": [
+    {
+      "decade": "1990s",
+      "day": "Mon",
+      "val": 4.62,
+      "clueLen": 15.39,
+      "count": 14349
+    },
+    {
+      "decade": "1990s",
+      "day": "Tue",
+      "val": 4.59,
+      "clueLen": 15.44,
+      "count": 14083
+    },
+    {
+      "decade": "1990s",
+      "day": "Wed",
+      "val": 4.59,
+      "clueLen": 15.23,
+      "count": 13665
+    },
+    {
+      "decade": "1990s",
+      "day": "Thu",
+      "val": 4.67,
+      "clueLen": 15.41,
+      "count": 13155
+    },
+    {
+      "decade": "1990s",
+      "day": "Fri",
+      "val": 4.96,
+      "clueLen": 15.86,
+      "count": 12069
+    },
+    {
+      "decade": "1990s",
+      "day": "Sat",
+      "val": 5.12,
+      "clueLen": 16.06,
+      "count": 11842
+    },
+    {
+      "decade": "1990s",
+      "day": "Sun",
+      "val": 4.77,
+      "clueLen": 15.83,
+      "count": 24842
+    },
+    {
+      "decade": "2000s",
+      "day": "Mon",
+      "val": 4.61,
+      "clueLen": 17.11,
+      "count": 23247
+    },
+    {
+      "decade": "2000s",
+      "day": "Tue",
+      "val": 4.56,
+      "clueLen": 16.88,
+      "count": 22975
+    },
+    {
+      "decade": "2000s",
+      "day": "Wed",
+      "val": 4.56,
+      "clueLen": 16.7,
+      "count": 22698
+    },
+    {
+      "decade": "2000s",
+      "day": "Thu",
+      "val": 4.69,
+      "clueLen": 17.4,
+      "count": 21852
+    },
+    {
+      "decade": "2000s",
+      "day": "Fri",
+      "val": 5.21,
+      "clueLen": 18.36,
+      "count": 19607
+    },
+    {
+      "decade": "2000s",
+      "day": "Sat",
+      "val": 5.27,
+      "clueLen": 18.68,
+      "count": 18774
+    },
+    {
+      "decade": "2000s",
+      "day": "Sun",
+      "val": 4.75,
+      "clueLen": 17.15,
+      "count": 40429
+    },
+    {
+      "decade": "2010s",
+      "day": "Mon",
+      "val": 4.62,
+      "clueLen": 20.45,
+      "count": 22984
+    },
+    {
+      "decade": "2010s",
+      "day": "Tue",
+      "val": 4.62,
+      "clueLen": 20.3,
+      "count": 22761
+    },
+    {
+      "decade": "2010s",
+      "day": "Wed",
+      "val": 4.63,
+      "clueLen": 20.16,
+      "count": 22480
+    },
+    {
+      "decade": "2010s",
+      "day": "Thu",
+      "val": 4.8,
+      "clueLen": 20.19,
+      "count": 21873
+    },
+    {
+      "decade": "2010s",
+      "day": "Fri",
+      "val": 5.19,
+      "clueLen": 21.06,
+      "count": 19401
+    },
+    {
+      "decade": "2010s",
+      "day": "Sat",
+      "val": 5.25,
+      "clueLen": 21.37,
+      "count": 19099
+    },
+    {
+      "decade": "2010s",
+      "day": "Sun",
+      "val": 4.82,
+      "clueLen": 19.28,
+      "count": 40056
+    },
+    {
+      "decade": "2020s",
+      "day": "Mon",
+      "val": 4.61,
+      "clueLen": 22.21,
+      "count": 4245
+    },
+    {
+      "decade": "2020s",
+      "day": "Tue",
+      "val": 4.64,
+      "clueLen": 22.23,
+      "count": 4207
+    },
+    {
+      "decade": "2020s",
+      "day": "Wed",
+      "val": 4.68,
+      "clueLen": 22.35,
+      "count": 4119
+    },
+    {
+      "decade": "2020s",
+      "day": "Thu",
+      "val": 4.75,
+      "clueLen": 21.95,
+      "count": 4102
+    },
+    {
+      "decade": "2020s",
+      "day": "Fri",
+      "val": 5.09,
+      "clueLen": 22.92,
+      "count": 3642
+    },
+    {
+      "decade": "2020s",
+      "day": "Sat",
+      "val": 5.18,
+      "clueLen": 22.86,
+      "count": 3555
+    },
+    {
+      "decade": "2020s",
+      "day": "Sun",
+      "val": 4.87,
+      "clueLen": 21.67,
+      "count": 7407
+    }
+  ],
+  "histogram": {
+    "All": [
+      {
+        "len": "3",
+        "count": 96417,
+        "pct": 20.4
+      },
+      {
+        "len": "4",
+        "count": 147904,
+        "pct": 31.2
+      },
+      {
+        "len": "5",
+        "count": 110865,
+        "pct": 23.4
+      },
+      {
+        "len": "6",
+        "count": 57371,
+        "pct": 12.1
+      },
+      {
+        "len": "7",
+        "count": 31921,
+        "pct": 6.7
+      },
+      {
+        "len": "8",
+        "count": 14674,
+        "pct": 3.1
+      },
+      {
+        "len": "9",
+        "count": 6408,
+        "pct": 1.4
+      },
+      {
+        "len": "10",
+        "count": 3741,
+        "pct": 0.8
+      },
+      {
+        "len": "11",
+        "count": 1434,
+        "pct": 0.3
+      },
+      {
+        "len": "12+",
+        "count": 2783,
+        "pct": 0.6
+      }
+    ],
+    "1990s": [
+      {
+        "len": "3",
+        "count": 19767,
+        "pct": 19.0
+      },
+      {
+        "len": "4",
+        "count": 34570,
+        "pct": 33.2
+      },
+      {
+        "len": "5",
+        "count": 25477,
+        "pct": 24.5
+      },
+      {
+        "len": "6",
+        "count": 12148,
+        "pct": 11.7
+      },
+      {
+        "len": "7",
+        "count": 6706,
+        "pct": 6.4
+      },
+      {
+        "len": "8",
+        "count": 2977,
+        "pct": 2.9
+      },
+      {
+        "len": "9",
+        "count": 981,
+        "pct": 0.9
+      },
+      {
+        "len": "10",
+        "count": 610,
+        "pct": 0.6
+      },
+      {
+        "len": "11",
+        "count": 193,
+        "pct": 0.2
+      },
+      {
+        "len": "12+",
+        "count": 576,
+        "pct": 0.6
+      }
+    ],
+    "2000s": [
+      {
+        "len": "3",
+        "count": 33458,
+        "pct": 19.7
+      },
+      {
+        "len": "4",
+        "count": 54115,
+        "pct": 31.9
+      },
+      {
+        "len": "5",
+        "count": 40358,
+        "pct": 23.8
+      },
+      {
+        "len": "6",
+        "count": 20593,
+        "pct": 12.1
+      },
+      {
+        "len": "7",
+        "count": 11319,
+        "pct": 6.7
+      },
+      {
+        "len": "8",
+        "count": 5149,
+        "pct": 3.0
+      },
+      {
+        "len": "9",
+        "count": 2010,
+        "pct": 1.2
+      },
+      {
+        "len": "10",
+        "count": 1132,
+        "pct": 0.7
+      },
+      {
+        "len": "11",
+        "count": 438,
+        "pct": 0.3
+      },
+      {
+        "len": "12+",
+        "count": 1010,
+        "pct": 0.6
+      }
+    ],
+    "2010s": [
+      {
+        "len": "3",
+        "count": 36361,
+        "pct": 21.6
+      },
+      {
+        "len": "4",
+        "count": 49748,
+        "pct": 29.5
+      },
+      {
+        "len": "5",
+        "count": 38145,
+        "pct": 22.6
+      },
+      {
+        "len": "6",
+        "count": 20817,
+        "pct": 12.3
+      },
+      {
+        "len": "7",
+        "count": 11883,
+        "pct": 7.0
+      },
+      {
+        "len": "8",
+        "count": 5539,
+        "pct": 3.3
+      },
+      {
+        "len": "9",
+        "count": 2885,
+        "pct": 1.7
+      },
+      {
+        "len": "10",
+        "count": 1633,
+        "pct": 1.0
+      },
+      {
+        "len": "11",
+        "count": 665,
+        "pct": 0.4
+      },
+      {
+        "len": "12+",
+        "count": 978,
+        "pct": 0.6
+      }
+    ],
+    "2020s": [
+      {
+        "len": "3",
+        "count": 6831,
+        "pct": 21.8
+      },
+      {
+        "len": "4",
+        "count": 9471,
+        "pct": 30.3
+      },
+      {
+        "len": "5",
+        "count": 6885,
+        "pct": 22.0
+      },
+      {
+        "len": "6",
+        "count": 3813,
+        "pct": 12.2
+      },
+      {
+        "len": "7",
+        "count": 2013,
+        "pct": 6.4
+      },
+      {
+        "len": "8",
+        "count": 1009,
+        "pct": 3.2
+      },
+      {
+        "len": "9",
+        "count": 532,
+        "pct": 1.7
+      },
+      {
+        "len": "10",
+        "count": 366,
+        "pct": 1.2
+      },
+      {
+        "len": "11",
+        "count": 138,
+        "pct": 0.4
+      },
+      {
+        "len": "12+",
+        "count": 219,
+        "pct": 0.7
+      }
+    ]
+  },
+  "bubbles": {
+    "All": [
+      {
+        "word": "ERA",
+        "count": 363,
+        "length": 3,
+        "ratePer100k": 76.7,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Timeline segment",
+            "year": 2021
+          },
+          {
+            "clue": "The \"E\" in B.C.E.",
+            "year": 2021
+          },
+          {
+            "clue": "Constitutional measure passed in '72 but never ratified",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "AREA",
+        "count": 323,
+        "length": 4,
+        "ratePer100k": 68.2,
+        "lift": 1.0,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Vicinity",
+            "year": 2021
+          },
+          {
+            "clue": "Calculus calculation",
+            "year": 2021
+          },
+          {
+            "clue": "Word with rest or play",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ERE",
+        "count": 322,
+        "length": 3,
+        "ratePer100k": 68.0,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Old-fashioned preposition",
+            "year": 2021
+          },
+          {
+            "clue": "Lead-in to now",
+            "year": 2021
+          },
+          {
+            "clue": "\"I shall see thee, ___ I die, look pale with love\": \"Much Ado About Nothing\"",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ELI",
+        "count": 302,
+        "length": 3,
+        "ratePer100k": 63.8,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Wearer of a \"Y\" sweatshirt",
+            "year": 2021
+          },
+          {
+            "clue": "One of football's Mannings",
+            "year": 2021
+          },
+          {
+            "clue": "Hebrew name meaning \"ascent\"",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ALE",
+        "count": 301,
+        "length": 3,
+        "ratePer100k": 63.6,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Pub brew",
+            "year": 2021
+          },
+          {
+            "clue": "Tap offering",
+            "year": 2021
+          },
+          {
+            "clue": "Drink in a tavern",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ETA",
+        "count": 291,
+        "length": 3,
+        "ratePer100k": 61.5,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Greek \"H\"",
+            "year": 2021
+          },
+          {
+            "clue": "Travel guess, for short",
+            "year": 2021
+          },
+          {
+            "clue": "I ___ Pi (punny fraternity name)",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ORE",
+        "count": 286,
+        "length": 3,
+        "ratePer100k": 60.4,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Cent : euro :: ___ : krona",
+            "year": 2021
+          },
+          {
+            "clue": "Elementium or obsidium, in World of Warcraft",
+            "year": 2021
+          },
+          {
+            "clue": "Lucky strike",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ONE",
+        "count": 281,
+        "length": 3,
+        "ratePer100k": 59.3,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "What the tangent of 45\u00ef\u00bf\u00bd is equal to",
+            "year": 2021
+          },
+          {
+            "clue": "It's represented by a dot in the top-left corner, in Braille",
+            "year": 2021
+          },
+          {
+            "clue": "Gastric acid, on the pH scale",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ERIE",
+        "count": 279,
+        "length": 4,
+        "ratePer100k": 58.9,
+        "lift": 1.0,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "People also known as the Cat Nation",
+            "year": 2021
+          },
+          {
+            "clue": "Lakeside city that's at one end of I-79",
+            "year": 2021
+          },
+          {
+            "clue": "Buffalo's lake",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ERR",
+        "count": 277,
+        "length": 3,
+        "ratePer100k": 58.5,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Goof",
+            "year": 2021
+          },
+          {
+            "clue": "Mess up",
+            "year": 2021
+          },
+          {
+            "clue": "Confuse wasabi with guacamole, say",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ATE",
+        "count": 275,
+        "length": 3,
+        "ratePer100k": 58.1,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "___ and ran",
+            "year": 2021
+          },
+          {
+            "clue": "Put away",
+            "year": 2021
+          },
+          {
+            "clue": "Absorbed, as a loss",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ALI",
+        "count": 265,
+        "length": 3,
+        "ratePer100k": 56.0,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Boxer who floated like a butterfly, stung like a bee",
+            "year": 2021
+          },
+          {
+            "clue": "2001 Will Smith title role",
+            "year": 2021
+          },
+          {
+            "clue": "Mahershala of \"Green Book\"",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ARE",
+        "count": 261,
+        "length": 3,
+        "ratePer100k": 55.1,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Exist",
+            "year": 2021
+          },
+          {
+            "clue": "Is after you?",
+            "year": 2021
+          },
+          {
+            "clue": "\"___ we having fun yet?\"",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "OLE",
+        "count": 253,
+        "length": 3,
+        "ratePer100k": 53.4,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "\"Bravo!\" relative",
+            "year": 2021
+          },
+          {
+            "clue": "Shout of support",
+            "year": 2021
+          },
+          {
+            "clue": "___ Miss of the N.C.A.A.",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ALA",
+        "count": 252,
+        "length": 3,
+        "ratePer100k": 53.2,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "In the fashion of",
+            "year": 2021
+          },
+          {
+            "clue": "John Lewis was born here: Abbr.",
+            "year": 2021
+          },
+          {
+            "clue": "Like",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ODE",
+        "count": 249,
+        "length": 3,
+        "ratePer100k": 52.6,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Bobbie Gentry's \"___ to Billie Joe\"",
+            "year": 2021
+          },
+          {
+            "clue": "Emerson's \"___ to Beauty\"",
+            "year": 2021
+          },
+          {
+            "clue": "Horace's \"Hymn to Mercury,\" for one",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "IRE",
+        "count": 247,
+        "length": 3,
+        "ratePer100k": 52.2,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Fury",
+            "year": 2021
+          },
+          {
+            "clue": "Ill temper",
+            "year": 2021
+          },
+          {
+            "clue": "Anger",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ADO",
+        "count": 247,
+        "length": 3,
+        "ratePer100k": 52.2,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Trouble",
+            "year": 2021
+          },
+          {
+            "clue": "Hurly-burly",
+            "year": 2021
+          },
+          {
+            "clue": "Kerfuffle",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ALOE",
+        "count": 246,
+        "length": 4,
+        "ratePer100k": 52.0,
+        "lift": 1.0,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Ingredient in some topical gels",
+            "year": 2021
+          },
+          {
+            "clue": "Ingredient in many balms",
+            "year": 2021
+          },
+          {
+            "clue": "Gel ingredient",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "SPA",
+        "count": 242,
+        "length": 3,
+        "ratePer100k": 51.1,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Facial spot",
+            "year": 2021
+          },
+          {
+            "clue": "Day ___",
+            "year": 2021
+          },
+          {
+            "clue": "Many a resort on the Dead Sea",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "EAR",
+        "count": 241,
+        "length": 3,
+        "ratePer100k": 50.9,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Musician's asset",
+            "year": 2021
+          },
+          {
+            "clue": "Big part of a dachshund",
+            "year": 2021
+          },
+          {
+            "clue": "Musicianship",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "EEL",
+        "count": 239,
+        "length": 3,
+        "ratePer100k": 50.5,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "A pelican gulper is a type of one",
+            "year": 2021
+          },
+          {
+            "clue": "Fish that's poisonous unless cooked",
+            "year": 2021
+          },
+          {
+            "clue": "Conger, for one",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ARIA",
+        "count": 239,
+        "length": 4,
+        "ratePer100k": 50.5,
+        "lift": 1.0,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Opera solo",
+            "year": 2021
+          },
+          {
+            "clue": "Singer's time to shine",
+            "year": 2021
+          },
+          {
+            "clue": "\"O mio babbino caro,\" e.g.",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ELSE",
+        "count": 229,
+        "length": 4,
+        "ratePer100k": 48.4,
+        "lift": 1.0,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "\"What ___ is new?\"",
+            "year": 2021
+          },
+          {
+            "clue": "\"What ___?\"",
+            "year": 2021
+          },
+          {
+            "clue": "Alternatively",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ACE",
+        "count": 228,
+        "length": 3,
+        "ratePer100k": 48.2,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Card in a royal flush",
+            "year": 2021
+          },
+          {
+            "clue": "Virtuoso",
+            "year": 2021
+          },
+          {
+            "clue": "King or queen topper",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ANTE",
+        "count": 228,
+        "length": 4,
+        "ratePer100k": 48.2,
+        "lift": 1.0,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Pot price",
+            "year": 2021
+          },
+          {
+            "clue": "Prefix with penultimate",
+            "year": 2021
+          },
+          {
+            "clue": "A jokester might say \"And the pot thickens\" after one",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ESS",
+        "count": 227,
+        "length": 3,
+        "ratePer100k": 47.9,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Certain curve",
+            "year": 2021
+          },
+          {
+            "clue": "Serpentine letter",
+            "year": 2021
+          },
+          {
+            "clue": "What \"...\" may represent",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "EDEN",
+        "count": 227,
+        "length": 4,
+        "ratePer100k": 47.9,
+        "lift": 1.0,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "___ Prairie, suburb of Minneapolis",
+            "year": 2021
+          },
+          {
+            "clue": "Paradise",
+            "year": 2021
+          },
+          {
+            "clue": "Setting depicted in the Sistine Chapel",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "END",
+        "count": 226,
+        "length": 3,
+        "ratePer100k": 47.7,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Be over",
+            "year": 2021
+          },
+          {
+            "clue": "Denouement",
+            "year": 2021
+          },
+          {
+            "clue": "Like-it-or-loathe-it bread piece",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ASH",
+        "count": 224,
+        "length": 3,
+        "ratePer100k": 47.3,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Wood for a baseball bat",
+            "year": 2021
+          },
+          {
+            "clue": "Vapers don't get it",
+            "year": 2021
+          },
+          {
+            "clue": "Wood in a baseball bat",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "AGE",
+        "count": 221,
+        "length": 3,
+        "ratePer100k": 46.7,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Grow older",
+            "year": 2021
+          },
+          {
+            "clue": "Grow long in the tooth",
+            "year": 2021
+          },
+          {
+            "clue": "Info on a dating profile",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "SEE",
+        "count": 217,
+        "length": 3,
+        "ratePer100k": 45.8,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Realize",
+            "year": 2021
+          },
+          {
+            "clue": "\"Get what I'm saying?\"",
+            "year": 2021
+          },
+          {
+            "clue": "Observe",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "OREO",
+        "count": 215,
+        "length": 4,
+        "ratePer100k": 45.4,
+        "lift": 1.0,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Treat with a 71%-to-29% cookie-to-cream ratio",
+            "year": 2021
+          },
+          {
+            "clue": "Black-and-white item in a sleeve",
+            "year": 2021
+          },
+          {
+            "clue": "Cookie that has been deemed kosher since 1997",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "EST",
+        "count": 215,
+        "length": 3,
+        "ratePer100k": 45.4,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Humorous suffix with \"most\" and \"best\"",
+            "year": 2021
+          },
+          {
+            "clue": "Body shop fig.",
+            "year": 2021
+          },
+          {
+            "clue": "The \"e\" of \"i.e.\"",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ENE",
+        "count": 214,
+        "length": 3,
+        "ratePer100k": 45.2,
+        "lift": 1.0,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Opposite of WSW",
+            "year": 2021
+          },
+          {
+            "clue": "Toronto-to-Montreal dir.",
+            "year": 2020
+          },
+          {
+            "clue": "Ending with xylyl",
+            "year": 2020
+          }
+        ]
+      }
+    ],
+    "1990s": [
+      {
+        "word": "AREA",
+        "count": 81,
+        "length": 4,
+        "ratePer100k": 77.9,
+        "lift": 1.14,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Domain",
+            "year": 1999
+          },
+          {
+            "clue": "Carpet layer's calculation",
+            "year": 1999
+          },
+          {
+            "clue": "Sphere",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "ERIE",
+        "count": 80,
+        "length": 4,
+        "ratePer100k": 76.9,
+        "lift": 1.31,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "New York's ___ Canal",
+            "year": 1999
+          },
+          {
+            "clue": "Buffalo's lake",
+            "year": 1999
+          },
+          {
+            "clue": "New York's most populous upstate county",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "ERE",
+        "count": 78,
+        "length": 3,
+        "ratePer100k": 75.0,
+        "lift": 1.1,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Prior to, to Prior",
+            "year": 1999
+          },
+          {
+            "clue": "Before, once",
+            "year": 1999
+          },
+          {
+            "clue": "Before",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "ERA",
+        "count": 76,
+        "length": 3,
+        "ratePer100k": 73.1,
+        "lift": 0.95,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Koufax's was 2.76",
+            "year": 1999
+          },
+          {
+            "clue": "Old NOW cause",
+            "year": 1999
+          },
+          {
+            "clue": "Big name in real estate",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "ALOE",
+        "count": 74,
+        "length": 4,
+        "ratePer100k": 71.2,
+        "lift": 1.37,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Skin aid",
+            "year": 1999
+          },
+          {
+            "clue": "Lotion ingredient",
+            "year": 1999
+          },
+          {
+            "clue": "Balm ingredient",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "ENE",
+        "count": 74,
+        "length": 3,
+        "ratePer100k": 71.2,
+        "lift": 1.57,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Tampa-to-Orlando dir.",
+            "year": 1999
+          },
+          {
+            "clue": "Chemical ending",
+            "year": 1999
+          },
+          {
+            "clue": "From Okla. City to Tulsa",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "ALE",
+        "count": 73,
+        "length": 3,
+        "ratePer100k": 70.2,
+        "lift": 1.1,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Kensington quaff",
+            "year": 1999
+          },
+          {
+            "clue": "Order at the Pig & Whistle",
+            "year": 1999
+          },
+          {
+            "clue": "Pub pint",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "ONE",
+        "count": 68,
+        "length": 3,
+        "ratePer100k": 65.4,
+        "lift": 1.1,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Microphone tester's word",
+            "year": 1999
+          },
+          {
+            "clue": "Wedded",
+            "year": 1999
+          },
+          {
+            "clue": "United",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "SPA",
+        "count": 67,
+        "length": 3,
+        "ratePer100k": 64.4,
+        "lift": 1.26,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Where one might take off on a vacation?",
+            "year": 1999
+          },
+          {
+            "clue": "Place to recuperate",
+            "year": 1999
+          },
+          {
+            "clue": "Losing ground?",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "ELI",
+        "count": 67,
+        "length": 3,
+        "ratePer100k": 64.4,
+        "lift": 1.01,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Ransom ___ Olds",
+            "year": 1999
+          },
+          {
+            "clue": "\"Boola Boola\" singer",
+            "year": 1999
+          },
+          {
+            "clue": "Harvard hater?",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "ATE",
+        "count": 66,
+        "length": 3,
+        "ratePer100k": 63.5,
+        "lift": 1.09,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Put away the dishes",
+            "year": 1999
+          },
+          {
+            "clue": "Dined",
+            "year": 1999
+          },
+          {
+            "clue": "Absorbed, as a loss",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "ORE",
+        "count": 66,
+        "length": 3,
+        "ratePer100k": 63.5,
+        "lift": 1.05,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Sourdough's find",
+            "year": 1999
+          },
+          {
+            "clue": "Source of iron",
+            "year": 1999
+          },
+          {
+            "clue": "Miner's quarry",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "ESS",
+        "count": 65,
+        "length": 3,
+        "ratePer100k": 62.5,
+        "lift": 1.3,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Part of a test track",
+            "year": 1999
+          },
+          {
+            "clue": "Curvaceous character",
+            "year": 1999
+          },
+          {
+            "clue": "Hook shape",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "EDEN",
+        "count": 65,
+        "length": 4,
+        "ratePer100k": 62.5,
+        "lift": 1.3,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "First place",
+            "year": 1999
+          },
+          {
+            "clue": "Hebrew for \"delight\"",
+            "year": 1999
+          },
+          {
+            "clue": "Paradise",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "ERR",
+        "count": 64,
+        "length": 3,
+        "ratePer100k": 61.5,
+        "lift": 1.05,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Slip",
+            "year": 1999
+          },
+          {
+            "clue": "Are all wet",
+            "year": 1999
+          },
+          {
+            "clue": "Drop the ball",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "NEE",
+        "count": 62,
+        "length": 3,
+        "ratePer100k": 59.6,
+        "lift": 1.38,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Maiden name indicator",
+            "year": 1999
+          },
+          {
+            "clue": "Once called",
+            "year": 1999
+          },
+          {
+            "clue": "Once named",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "ADO",
+        "count": 61,
+        "length": 3,
+        "ratePer100k": 58.7,
+        "lift": 1.12,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Hornet's nest",
+            "year": 1999
+          },
+          {
+            "clue": "Hurry-scurry",
+            "year": 1999
+          },
+          {
+            "clue": "Difficulty",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "ALA",
+        "count": 61,
+        "length": 3,
+        "ratePer100k": 58.7,
+        "lift": 1.1,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Fla. neighbor",
+            "year": 1999
+          },
+          {
+            "clue": "In the style of",
+            "year": 1999
+          },
+          {
+            "clue": "After",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "EEL",
+        "count": 61,
+        "length": 3,
+        "ratePer100k": 58.7,
+        "lift": 1.16,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Moray, e.g.",
+            "year": 1999
+          },
+          {
+            "clue": "Wriggler",
+            "year": 1999
+          },
+          {
+            "clue": "Sushi order",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "ARE",
+        "count": 61,
+        "length": 3,
+        "ratePer100k": 58.7,
+        "lift": 1.06,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "\"___ you happy now?\"",
+            "year": 1999
+          },
+          {
+            "clue": "\"You ___ There\"",
+            "year": 1999
+          },
+          {
+            "clue": "Remain",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "ETA",
+        "count": 60,
+        "length": 3,
+        "ratePer100k": 57.7,
+        "lift": 0.94,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "LAX posting",
+            "year": 1999
+          },
+          {
+            "clue": "Fraternity letter",
+            "year": 1999
+          },
+          {
+            "clue": "Airport abbr.",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "ALI",
+        "count": 59,
+        "length": 3,
+        "ratePer100k": 56.7,
+        "lift": 1.01,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Champ of 10/30/74",
+            "year": 1999
+          },
+          {
+            "clue": "\"Aladdin\" prince",
+            "year": 1999
+          },
+          {
+            "clue": "MacGraw of \"Love Story\"",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "END",
+        "count": 58,
+        "length": 3,
+        "ratePer100k": 55.8,
+        "lift": 1.17,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Tackle's teammate",
+            "year": 1999
+          },
+          {
+            "clue": "Tip",
+            "year": 1999
+          },
+          {
+            "clue": "Objective",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "ASH",
+        "count": 57,
+        "length": 3,
+        "ratePer100k": 54.8,
+        "lift": 1.16,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Grate expectations?",
+            "year": 1999
+          },
+          {
+            "clue": "Hot flick?",
+            "year": 1999
+          },
+          {
+            "clue": "Hair color",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "ANTE",
+        "count": 55,
+        "length": 4,
+        "ratePer100k": 52.9,
+        "lift": 1.1,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Pay to play",
+            "year": 1999
+          },
+          {
+            "clue": "Cough (up)",
+            "year": 1999
+          },
+          {
+            "clue": "At times it's upped",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "ACE",
+        "count": 55,
+        "length": 3,
+        "ratePer100k": 52.9,
+        "lift": 1.1,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Sampras specialty",
+            "year": 1999
+          },
+          {
+            "clue": "Bandage brand",
+            "year": 1999
+          },
+          {
+            "clue": "Phenom",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "IDEA",
+        "count": 54,
+        "length": 4,
+        "ratePer100k": 51.9,
+        "lift": 1.21,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Notion",
+            "year": 1999
+          },
+          {
+            "clue": "\"I had no ___!\"",
+            "year": 1999
+          },
+          {
+            "clue": "Bright thought",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "IRE",
+        "count": 53,
+        "length": 3,
+        "ratePer100k": 51.0,
+        "lift": 0.98,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "High dudgeon",
+            "year": 1999
+          },
+          {
+            "clue": "Fury",
+            "year": 1999
+          },
+          {
+            "clue": "Burning heat",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "ESE",
+        "count": 53,
+        "length": 3,
+        "ratePer100k": 51.0,
+        "lift": 1.18,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Wind dir.",
+            "year": 1999
+          },
+          {
+            "clue": "Siam suffix",
+            "year": 1999
+          },
+          {
+            "clue": "Reverse of WNW",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "OLEO",
+        "count": 52,
+        "length": 4,
+        "ratePer100k": 50.0,
+        "lift": 1.52,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Corn product",
+            "year": 1999
+          },
+          {
+            "clue": "Toast topper",
+            "year": 1999
+          },
+          {
+            "clue": "Spread served in bars",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "ARIA",
+        "count": 52,
+        "length": 4,
+        "ratePer100k": 50.0,
+        "lift": 0.99,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Soprano's song, maybe",
+            "year": 1999
+          },
+          {
+            "clue": "Price presentation",
+            "year": 1999
+          },
+          {
+            "clue": "Star turn at La Scala",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "ONCE",
+        "count": 51,
+        "length": 4,
+        "ratePer100k": 49.0,
+        "lift": 1.41,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "As soon as",
+            "year": 1999
+          },
+          {
+            "clue": "In the old days",
+            "year": 1999
+          },
+          {
+            "clue": "Fairy tale start",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "ELSE",
+        "count": 50,
+        "length": 4,
+        "ratePer100k": 48.1,
+        "lift": 0.99,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "\"So what ___ is new?\"",
+            "year": 1999
+          },
+          {
+            "clue": "Last word in a threat",
+            "year": 1999
+          },
+          {
+            "clue": "\"If all ___ fails...\"",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "SEE",
+        "count": 50,
+        "length": 3,
+        "ratePer100k": 48.1,
+        "lift": 1.05,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "\"Get it?\"",
+            "year": 1999
+          },
+          {
+            "clue": "Get the point",
+            "year": 1999
+          },
+          {
+            "clue": "\"What did I tell you?\"",
+            "year": 1999
+          }
+        ]
+      },
+      {
+        "word": "EST",
+        "count": 50,
+        "length": 3,
+        "ratePer100k": 48.1,
+        "lift": 1.06,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "N.Y. winter hours",
+            "year": 1999
+          },
+          {
+            "clue": "Guinness ending",
+            "year": 1999
+          },
+          {
+            "clue": "Werner Erhard teaching",
+            "year": 1999
+          }
+        ]
+      }
+    ],
+    "2000s": [
+      {
+        "word": "AREA",
+        "count": 124,
+        "length": 4,
+        "ratePer100k": 73.1,
+        "lift": 1.07,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Confines",
+            "year": 2009
+          },
+          {
+            "clue": "Department",
+            "year": 2009
+          },
+          {
+            "clue": "Word after gray or Bay",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "ERA",
+        "count": 124,
+        "length": 3,
+        "ratePer100k": 73.1,
+        "lift": 0.95,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Long, long time",
+            "year": 2009
+          },
+          {
+            "clue": "Prohibition, e.g.",
+            "year": 2009
+          },
+          {
+            "clue": "Stat for Gooden or Maddux",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "ELI",
+        "count": 123,
+        "length": 3,
+        "ratePer100k": 72.5,
+        "lift": 1.14,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "QB Manning",
+            "year": 2009
+          },
+          {
+            "clue": "\"The Whiffenpoof Song\" singer",
+            "year": 2009
+          },
+          {
+            "clue": "Yale student",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "ERE",
+        "count": 122,
+        "length": 3,
+        "ratePer100k": 71.9,
+        "lift": 1.06,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Before, to Byron",
+            "year": 2009
+          },
+          {
+            "clue": "Bard's before",
+            "year": 2009
+          },
+          {
+            "clue": "\"Able was I ___ I saw Elba\"",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "ERIE",
+        "count": 100,
+        "length": 4,
+        "ratePer100k": 59.0,
+        "lift": 1.0,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Niagara River's source",
+            "year": 2009
+          },
+          {
+            "clue": "Buffalo's county",
+            "year": 2009
+          },
+          {
+            "clue": "Lake bordering four states",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "ETA",
+        "count": 100,
+        "length": 3,
+        "ratePer100k": 59.0,
+        "lift": 0.96,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Letter after Z",
+            "year": 2009
+          },
+          {
+            "clue": "Theta preceder",
+            "year": 2009
+          },
+          {
+            "clue": "Gate guess: Abbr.",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "ALI",
+        "count": 97,
+        "length": 3,
+        "ratePer100k": 57.2,
+        "lift": 1.02,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Rubina ___ of \"Slumdog Millionaire\"",
+            "year": 2009
+          },
+          {
+            "clue": "2001 biopic",
+            "year": 2009
+          },
+          {
+            "clue": "Iranian supreme leader ___ Khamenei",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "ONE",
+        "count": 95,
+        "length": 3,
+        "ratePer100k": 56.0,
+        "lift": 0.94,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Cyclops eye count",
+            "year": 2009
+          },
+          {
+            "clue": "Cosine of zero degrees",
+            "year": 2009
+          },
+          {
+            "clue": "Marine ___ (presidential helicopter)",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "ERR",
+        "count": 93,
+        "length": 3,
+        "ratePer100k": 54.8,
+        "lift": 0.94,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Mess up",
+            "year": 2009
+          },
+          {
+            "clue": "Go wrong",
+            "year": 2009
+          },
+          {
+            "clue": "\"Do they not ___ that devise evil?\": Proverbs 14:22",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "ORE",
+        "count": 92,
+        "length": 3,
+        "ratePer100k": 54.3,
+        "lift": 0.9,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Metal on its way to a refinery",
+            "year": 2009
+          },
+          {
+            "clue": "Uranium source, e.g.",
+            "year": 2009
+          },
+          {
+            "clue": "Vein contents",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "ATE",
+        "count": 92,
+        "length": 3,
+        "ratePer100k": 54.3,
+        "lift": 0.93,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Had a bite",
+            "year": 2009
+          },
+          {
+            "clue": "Had eggs, e.g.",
+            "year": 2009
+          },
+          {
+            "clue": "Had brunch",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "ARE",
+        "count": 92,
+        "length": 3,
+        "ratePer100k": 54.3,
+        "lift": 0.98,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "\"___ not!\"",
+            "year": 2009
+          },
+          {
+            "clue": "\"Right you ___!\"",
+            "year": 2009
+          },
+          {
+            "clue": "Word with you",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "IRE",
+        "count": 90,
+        "length": 3,
+        "ratePer100k": 53.1,
+        "lift": 1.02,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "U.K. neighbor",
+            "year": 2009
+          },
+          {
+            "clue": "Boiling point?",
+            "year": 2009
+          },
+          {
+            "clue": "Ill temper",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "EAR",
+        "count": 90,
+        "length": 3,
+        "ratePer100k": 53.1,
+        "lift": 1.04,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Human body part with vestigial muscles",
+            "year": 2009
+          },
+          {
+            "clue": "Musical sense",
+            "year": 2009
+          },
+          {
+            "clue": "Hammer site",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "EDEN",
+        "count": 89,
+        "length": 4,
+        "ratePer100k": 52.5,
+        "lift": 1.09,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Fall site",
+            "year": 2009
+          },
+          {
+            "clue": "First couple's home",
+            "year": 2009
+          },
+          {
+            "clue": "First place?",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "ESE",
+        "count": 89,
+        "length": 3,
+        "ratePer100k": 52.5,
+        "lift": 1.21,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Jargon ender",
+            "year": 2009
+          },
+          {
+            "clue": "Legal conclusion?",
+            "year": 2009
+          },
+          {
+            "clue": "Legal ending",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "ARIA",
+        "count": 89,
+        "length": 4,
+        "ratePer100k": 52.5,
+        "lift": 1.04,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Diva's number",
+            "year": 2009
+          },
+          {
+            "clue": "\"Votre toast,\" for one",
+            "year": 2009
+          },
+          {
+            "clue": "\"O terra, addio,\" e.g.",
+            "year": 2008
+          }
+        ]
+      },
+      {
+        "word": "OLE",
+        "count": 88,
+        "length": 3,
+        "ratePer100k": 51.9,
+        "lift": 0.97,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Roar for a toreador",
+            "year": 2009
+          },
+          {
+            "clue": "___ Miss",
+            "year": 2009
+          },
+          {
+            "clue": "Cheer for a matador",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "ALOE",
+        "count": 87,
+        "length": 4,
+        "ratePer100k": 51.3,
+        "lift": 0.99,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Sunscreen additive",
+            "year": 2009
+          },
+          {
+            "clue": "Skin cream additive",
+            "year": 2009
+          },
+          {
+            "clue": "Soothing succulent",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "ELSE",
+        "count": 84,
+        "length": 4,
+        "ratePer100k": 49.5,
+        "lift": 1.02,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Additional",
+            "year": 2009
+          },
+          {
+            "clue": "Aside from that",
+            "year": 2009
+          },
+          {
+            "clue": "\"You're something ___!\"",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "ESS",
+        "count": 84,
+        "length": 3,
+        "ratePer100k": 49.5,
+        "lift": 1.03,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Swan's shape",
+            "year": 2009
+          },
+          {
+            "clue": "Slalom section",
+            "year": 2009
+          },
+          {
+            "clue": "Count concluder?",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "ADO",
+        "count": 82,
+        "length": 3,
+        "ratePer100k": 48.4,
+        "lift": 0.93,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Stir",
+            "year": 2009
+          },
+          {
+            "clue": "Hubbub",
+            "year": 2009
+          },
+          {
+            "clue": "Whirl",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "OREO",
+        "count": 82,
+        "length": 4,
+        "ratePer100k": 48.4,
+        "lift": 1.06,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Nabisco cookie",
+            "year": 2009
+          },
+          {
+            "clue": "McFlurry flavor",
+            "year": 2009
+          },
+          {
+            "clue": "\"Milk's favorite cookie,\" in commercials",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "ALE",
+        "count": 82,
+        "length": 3,
+        "ratePer100k": 48.4,
+        "lift": 0.76,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Draft pick?",
+            "year": 2009
+          },
+          {
+            "clue": "Pub order",
+            "year": 2009
+          },
+          {
+            "clue": "Ginger ___",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "ANT",
+        "count": 82,
+        "length": 3,
+        "ratePer100k": 48.4,
+        "lift": 1.12,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Insect with a queen",
+            "year": 2009
+          },
+          {
+            "clue": "One in a long line of workers?",
+            "year": 2009
+          },
+          {
+            "clue": "Toiler on a hill",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "IDEA",
+        "count": 81,
+        "length": 4,
+        "ratePer100k": 47.8,
+        "lift": 1.11,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Think piece?",
+            "year": 2009
+          },
+          {
+            "clue": "Inkling",
+            "year": 2009
+          },
+          {
+            "clue": "Start of a plan",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "EST",
+        "count": 81,
+        "length": 3,
+        "ratePer100k": 47.8,
+        "lift": 1.05,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Guinness suffix",
+            "year": 2009
+          },
+          {
+            "clue": "French direction",
+            "year": 2009
+          },
+          {
+            "clue": "Maximal ending",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "ODE",
+        "count": 78,
+        "length": 3,
+        "ratePer100k": 46.0,
+        "lift": 0.87,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Salute in stanzas",
+            "year": 2009
+          },
+          {
+            "clue": "\"___ to Billie Joe\" (1967 #1 hit)",
+            "year": 2009
+          },
+          {
+            "clue": "Tribute with feet",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "AGE",
+        "count": 78,
+        "length": 3,
+        "ratePer100k": 46.0,
+        "lift": 0.99,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Obituary datum",
+            "year": 2009
+          },
+          {
+            "clue": "Subject of many lies",
+            "year": 2009
+          },
+          {
+            "clue": "Life time?",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "EEL",
+        "count": 78,
+        "length": 3,
+        "ratePer100k": 46.0,
+        "lift": 0.91,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Frog predator",
+            "year": 2009
+          },
+          {
+            "clue": "Snakelike fish",
+            "year": 2009
+          },
+          {
+            "clue": "Wriggly fish",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "ANTI",
+        "count": 77,
+        "length": 4,
+        "ratePer100k": 45.4,
+        "lift": 1.13,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Dead set against",
+            "year": 2009
+          },
+          {
+            "clue": "Non-pro?",
+            "year": 2009
+          },
+          {
+            "clue": "Voting no",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "ANTE",
+        "count": 77,
+        "length": 4,
+        "ratePer100k": 45.4,
+        "lift": 0.94,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "It may be raised at a table",
+            "year": 2009
+          },
+          {
+            "clue": "Start the kitty",
+            "year": 2009
+          },
+          {
+            "clue": "Chip without dip?",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "APE",
+        "count": 75,
+        "length": 3,
+        "ratePer100k": 44.2,
+        "lift": 1.03,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Mimic",
+            "year": 2009
+          },
+          {
+            "clue": "Copier",
+            "year": 2009
+          },
+          {
+            "clue": "Troglodyte",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "ALEE",
+        "count": 75,
+        "length": 4,
+        "ratePer100k": 44.2,
+        "lift": 1.2,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Toward the quiet side",
+            "year": 2009
+          },
+          {
+            "clue": "\"Hard ___!\" (captain's order)",
+            "year": 2009
+          },
+          {
+            "clue": "Away from the wind",
+            "year": 2009
+          }
+        ]
+      },
+      {
+        "word": "AHA",
+        "count": 74,
+        "length": 3,
+        "ratePer100k": 43.6,
+        "lift": 1.09,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "\"Gotcha!\"",
+            "year": 2009
+          },
+          {
+            "clue": "\"Now I get it!\"",
+            "year": 2009
+          },
+          {
+            "clue": "\"Eureka!\"",
+            "year": 2009
+          }
+        ]
+      }
+    ],
+    "2010s": [
+      {
+        "word": "ERA",
+        "count": 138,
+        "length": 3,
+        "ratePer100k": 81.8,
+        "lift": 1.07,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Presidential time",
+            "year": 2019
+          },
+          {
+            "clue": "Baseball stat that's better when it's lower",
+            "year": 2019
+          },
+          {
+            "clue": "Long stretch",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "ALE",
+        "count": 119,
+        "length": 3,
+        "ratePer100k": 70.6,
+        "lift": 1.11,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Steinful",
+            "year": 2019
+          },
+          {
+            "clue": "Order in a pub",
+            "year": 2019
+          },
+          {
+            "clue": "Middle-earth quaff",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "ORE",
+        "count": 107,
+        "length": 3,
+        "ratePer100k": 63.4,
+        "lift": 1.05,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Metal from a mine",
+            "year": 2019
+          },
+          {
+            "clue": "You can dig it",
+            "year": 2019
+          },
+          {
+            "clue": "Carnotite, for example",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "ODE",
+        "count": 104,
+        "length": 3,
+        "ratePer100k": 61.7,
+        "lift": 1.17,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Salute in stanzas",
+            "year": 2019
+          },
+          {
+            "clue": "Tribute of a sort",
+            "year": 2019
+          },
+          {
+            "clue": "Thomas Gray wrote one on Eton College",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "ONE",
+        "count": 103,
+        "length": 3,
+        "ratePer100k": 61.1,
+        "lift": 1.03,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "\"Blastoff!\" preceder",
+            "year": 2019
+          },
+          {
+            "clue": "Its square equals its square root",
+            "year": 2019
+          },
+          {
+            "clue": "United",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "ERE",
+        "count": 103,
+        "length": 3,
+        "ratePer100k": 61.1,
+        "lift": 0.9,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Lead-in to long",
+            "year": 2019
+          },
+          {
+            "clue": "Before, in verse",
+            "year": 2019
+          },
+          {
+            "clue": "Before, to bards",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "ALA",
+        "count": 100,
+        "length": 3,
+        "ratePer100k": 59.3,
+        "lift": 1.11,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Part of Dixie: Abbr.",
+            "year": 2019
+          },
+          {
+            "clue": "Pie ___ mode",
+            "year": 2019
+          },
+          {
+            "clue": "It abuts the Fla. panhandle",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "AREA",
+        "count": 100,
+        "length": 4,
+        "ratePer100k": 59.3,
+        "lift": 0.87,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Zone",
+            "year": 2019
+          },
+          {
+            "clue": "Carpet measurement",
+            "year": 2019
+          },
+          {
+            "clue": "Calculation that may involve pi",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "ETA",
+        "count": 99,
+        "length": 3,
+        "ratePer100k": 58.7,
+        "lift": 0.96,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Texter's \"When are you coming?\"",
+            "year": 2019
+          },
+          {
+            "clue": "GPS calculation, for short",
+            "year": 2019
+          },
+          {
+            "clue": "Athenian vowel",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "OLE",
+        "count": 97,
+        "length": 3,
+        "ratePer100k": 57.5,
+        "lift": 1.08,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Encouraging cheer",
+            "year": 2019
+          },
+          {
+            "clue": "Estadio exclamation",
+            "year": 2019
+          },
+          {
+            "clue": "Cry at a ring",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "ERR",
+        "count": 95,
+        "length": 3,
+        "ratePer100k": 56.3,
+        "lift": 0.96,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Mess up",
+            "year": 2019
+          },
+          {
+            "clue": "Slip",
+            "year": 2019
+          },
+          {
+            "clue": "Slip up",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "ELI",
+        "count": 95,
+        "length": 3,
+        "ratePer100k": 56.3,
+        "lift": 0.88,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "QB Manning",
+            "year": 2019
+          },
+          {
+            "clue": "Clockmaker ___ Terry",
+            "year": 2019
+          },
+          {
+            "clue": "Ivy League nickname",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "ALI",
+        "count": 92,
+        "length": 3,
+        "ratePer100k": 54.5,
+        "lift": 0.97,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Mahershala of \"Green Book\"",
+            "year": 2019
+          },
+          {
+            "clue": "\"Aladdin\" alter ego",
+            "year": 2019
+          },
+          {
+            "clue": "___ Baba",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "ATE",
+        "count": 92,
+        "length": 3,
+        "ratePer100k": 54.5,
+        "lift": 0.94,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Cleaned the dishes?",
+            "year": 2019
+          },
+          {
+            "clue": "Had",
+            "year": 2019
+          },
+          {
+            "clue": "Snacked on",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "ASH",
+        "count": 92,
+        "length": 3,
+        "ratePer100k": 54.5,
+        "lift": 1.15,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "___ Wednesday",
+            "year": 2019
+          },
+          {
+            "clue": "Louisville Slugger material",
+            "year": 2019
+          },
+          {
+            "clue": "All the dirt on Santa?",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "ARE",
+        "count": 91,
+        "length": 3,
+        "ratePer100k": 54.0,
+        "lift": 0.98,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Consist of",
+            "year": 2019
+          },
+          {
+            "clue": "What \"r\" might signify",
+            "year": 2019
+          },
+          {
+            "clue": "Is for two?",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "TEE",
+        "count": 87,
+        "length": 3,
+        "ratePer100k": 51.6,
+        "lift": 1.31,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "First of three?",
+            "year": 2019
+          },
+          {
+            "clue": "Shorts go-with",
+            "year": 2019
+          },
+          {
+            "clue": "Certain intersection",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "SPA",
+        "count": 87,
+        "length": 3,
+        "ratePer100k": 51.6,
+        "lift": 1.01,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Place with hot stones",
+            "year": 2019
+          },
+          {
+            "clue": "Place where mud and stones might be found",
+            "year": 2019
+          },
+          {
+            "clue": "Day ___ (getaway)",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "ADO",
+        "count": 86,
+        "length": 3,
+        "ratePer100k": 51.0,
+        "lift": 0.98,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "\"Without further ___ ...\"",
+            "year": 2019
+          },
+          {
+            "clue": "Clamor",
+            "year": 2019
+          },
+          {
+            "clue": "Big fuss",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "EAR",
+        "count": 85,
+        "length": 3,
+        "ratePer100k": 50.4,
+        "lift": 0.99,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Serving of corn",
+            "year": 2019
+          },
+          {
+            "clue": "Big part of an elephant",
+            "year": 2019
+          },
+          {
+            "clue": "Attention",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "ERIE",
+        "count": 83,
+        "length": 4,
+        "ratePer100k": 49.2,
+        "lift": 0.84,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "1813 battle site in the War of 1812",
+            "year": 2019
+          },
+          {
+            "clue": "One of the Great Lakes",
+            "year": 2019
+          },
+          {
+            "clue": "Lake bordered by four states and a province",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "ACE",
+        "count": 80,
+        "length": 3,
+        "ratePer100k": 47.4,
+        "lift": 0.99,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "High/low card",
+            "year": 2019
+          },
+          {
+            "clue": "Nail",
+            "year": 2019
+          },
+          {
+            "clue": "Star pitcher",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "IRE",
+        "count": 80,
+        "length": 3,
+        "ratePer100k": 47.4,
+        "lift": 0.91,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Emotion that's \"raised\"",
+            "year": 2019
+          },
+          {
+            "clue": "Wrath",
+            "year": 2019
+          },
+          {
+            "clue": "Steam",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "IRA",
+        "count": 79,
+        "length": 3,
+        "ratePer100k": 46.8,
+        "lift": 1.05,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "An early withdrawal from this incurs a penalty, in brief",
+            "year": 2019
+          },
+          {
+            "clue": "401(k) alternative",
+            "year": 2019
+          },
+          {
+            "clue": "Portfolio part, for short",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "EEL",
+        "count": 78,
+        "length": 3,
+        "ratePer100k": 46.2,
+        "lift": 0.92,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Cause of a shocking Amazon charge?",
+            "year": 2019
+          },
+          {
+            "clue": "Base of kabayaki",
+            "year": 2019
+          },
+          {
+            "clue": "This may shock you",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "END",
+        "count": 78,
+        "length": 3,
+        "ratePer100k": 46.2,
+        "lift": 0.97,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Derriere",
+            "year": 2019
+          },
+          {
+            "clue": "Event studied in eschatology, with \"the\"",
+            "year": 2019
+          },
+          {
+            "clue": "Conclusion",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "ELSE",
+        "count": 77,
+        "length": 4,
+        "ratePer100k": 45.7,
+        "lift": 0.94,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "\"Or ___!\" (end of an ultimatum)",
+            "year": 2019
+          },
+          {
+            "clue": "Ultimatum word",
+            "year": 2019
+          },
+          {
+            "clue": "\"What ___?\"",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "ARIA",
+        "count": 77,
+        "length": 4,
+        "ratePer100k": 45.7,
+        "lift": 0.9,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "\"Vissi d'arte,\" in \"Tosca\"",
+            "year": 2019
+          },
+          {
+            "clue": "Something that can be performed da capo",
+            "year": 2019
+          },
+          {
+            "clue": "Donizetti's \"Pour mon ame,\" e.g.",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "AGE",
+        "count": 76,
+        "length": 3,
+        "ratePer100k": 45.1,
+        "lift": 0.97,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Add years",
+            "year": 2019
+          },
+          {
+            "clue": "Estimation from dating",
+            "year": 2019
+          },
+          {
+            "clue": "18+, e.g., in order to be able to vote",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "ASS",
+        "count": 76,
+        "length": 3,
+        "ratePer100k": 45.1,
+        "lift": 1.16,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Biblical mount",
+            "year": 2019
+          },
+          {
+            "clue": "Buffoon",
+            "year": 2019
+          },
+          {
+            "clue": "Ending with kick or smart",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "SEE",
+        "count": 75,
+        "length": 3,
+        "ratePer100k": 44.5,
+        "lift": 0.97,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Catch, as a movie",
+            "year": 2019
+          },
+          {
+            "clue": "Spot",
+            "year": 2019
+          },
+          {
+            "clue": "Match",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "ANTE",
+        "count": 75,
+        "length": 4,
+        "ratePer100k": 44.5,
+        "lift": 0.92,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Prepare to get a hand",
+            "year": 2019
+          },
+          {
+            "clue": "The \"a\" of a.m.",
+            "year": 2019
+          },
+          {
+            "clue": "Poker stake",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "EAT",
+        "count": 74,
+        "length": 3,
+        "ratePer100k": 43.9,
+        "lift": 1.07,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Accept as a loss, informally",
+            "year": 2019
+          },
+          {
+            "clue": "Verb whose past tense is formed by moving the first letter to the end",
+            "year": 2019
+          },
+          {
+            "clue": "Break a hunger strike",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "OREO",
+        "count": 73,
+        "length": 4,
+        "ratePer100k": 43.3,
+        "lift": 0.95,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Cookie that's often pulled apart",
+            "year": 2019
+          },
+          {
+            "clue": "Stackable cookie",
+            "year": 2019
+          },
+          {
+            "clue": "Dunkable treat",
+            "year": 2019
+          }
+        ]
+      },
+      {
+        "word": "ESP",
+        "count": 73,
+        "length": 3,
+        "ratePer100k": 43.3,
+        "lift": 1.21,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Possible response to \"How did you know?\"",
+            "year": 2019
+          },
+          {
+            "clue": "Psychic ability, in brief",
+            "year": 2019
+          },
+          {
+            "clue": "Rafael Nadal's country, in the Olympics",
+            "year": 2019
+          }
+        ]
+      }
+    ],
+    "2020s": [
+      {
+        "word": "ETA",
+        "count": 32,
+        "length": 3,
+        "ratePer100k": 102.3,
+        "lift": 1.66,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Greek \"H\"",
+            "year": 2021
+          },
+          {
+            "clue": "Travel guess, for short",
+            "year": 2021
+          },
+          {
+            "clue": "I ___ Pi (punny fraternity name)",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ALE",
+        "count": 27,
+        "length": 3,
+        "ratePer100k": 86.3,
+        "lift": 1.36,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Pub brew",
+            "year": 2021
+          },
+          {
+            "clue": "Tap offering",
+            "year": 2021
+          },
+          {
+            "clue": "Drink in a tavern",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ERR",
+        "count": 25,
+        "length": 3,
+        "ratePer100k": 79.9,
+        "lift": 1.37,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Goof",
+            "year": 2021
+          },
+          {
+            "clue": "Mess up",
+            "year": 2021
+          },
+          {
+            "clue": "Confuse wasabi with guacamole, say",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ERA",
+        "count": 25,
+        "length": 3,
+        "ratePer100k": 79.9,
+        "lift": 1.04,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Timeline segment",
+            "year": 2021
+          },
+          {
+            "clue": "The \"E\" in B.C.E.",
+            "year": 2021
+          },
+          {
+            "clue": "Constitutional measure passed in '72 but never ratified",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ATE",
+        "count": 25,
+        "length": 3,
+        "ratePer100k": 79.9,
+        "lift": 1.38,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "___ and ran",
+            "year": 2021
+          },
+          {
+            "clue": "Put away",
+            "year": 2021
+          },
+          {
+            "clue": "Absorbed, as a loss",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "IRE",
+        "count": 24,
+        "length": 3,
+        "ratePer100k": 76.7,
+        "lift": 1.47,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Fury",
+            "year": 2021
+          },
+          {
+            "clue": "Ill temper",
+            "year": 2021
+          },
+          {
+            "clue": "Anger",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "EEL",
+        "count": 22,
+        "length": 3,
+        "ratePer100k": 70.3,
+        "lift": 1.39,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "A pelican gulper is a type of one",
+            "year": 2021
+          },
+          {
+            "clue": "Fish that's poisonous unless cooked",
+            "year": 2021
+          },
+          {
+            "clue": "Conger, for one",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "SEE",
+        "count": 22,
+        "length": 3,
+        "ratePer100k": 70.3,
+        "lift": 1.53,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Realize",
+            "year": 2021
+          },
+          {
+            "clue": "\"Get what I'm saying?\"",
+            "year": 2021
+          },
+          {
+            "clue": "Observe",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "EAR",
+        "count": 22,
+        "length": 3,
+        "ratePer100k": 70.3,
+        "lift": 1.38,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Musician's asset",
+            "year": 2021
+          },
+          {
+            "clue": "Big part of a dachshund",
+            "year": 2021
+          },
+          {
+            "clue": "Musicianship",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ALA",
+        "count": 22,
+        "length": 3,
+        "ratePer100k": 70.3,
+        "lift": 1.32,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "In the fashion of",
+            "year": 2021
+          },
+          {
+            "clue": "John Lewis was born here: Abbr.",
+            "year": 2021
+          },
+          {
+            "clue": "Like",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ACE",
+        "count": 22,
+        "length": 3,
+        "ratePer100k": 70.3,
+        "lift": 1.46,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Card in a royal flush",
+            "year": 2021
+          },
+          {
+            "clue": "Virtuoso",
+            "year": 2021
+          },
+          {
+            "clue": "King or queen topper",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ARIA",
+        "count": 21,
+        "length": 4,
+        "ratePer100k": 67.1,
+        "lift": 1.33,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Opera solo",
+            "year": 2021
+          },
+          {
+            "clue": "Singer's time to shine",
+            "year": 2021
+          },
+          {
+            "clue": "\"O mio babbino caro,\" e.g.",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ANTE",
+        "count": 21,
+        "length": 4,
+        "ratePer100k": 67.1,
+        "lift": 1.39,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Pot price",
+            "year": 2021
+          },
+          {
+            "clue": "Prefix with penultimate",
+            "year": 2021
+          },
+          {
+            "clue": "A jokester might say \"And the pot thickens\" after one",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ORE",
+        "count": 21,
+        "length": 3,
+        "ratePer100k": 67.1,
+        "lift": 1.11,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Cent : euro :: ___ : krona",
+            "year": 2021
+          },
+          {
+            "clue": "Elementium or obsidium, in World of Warcraft",
+            "year": 2021
+          },
+          {
+            "clue": "Lucky strike",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "SEA",
+        "count": 20,
+        "length": 3,
+        "ratePer100k": 63.9,
+        "lift": 1.67,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Lead-in to cow or lion",
+            "year": 2021
+          },
+          {
+            "clue": "What floats your boat?",
+            "year": 2021
+          },
+          {
+            "clue": "Head for a cow, horse or lion?",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "AGE",
+        "count": 20,
+        "length": 3,
+        "ratePer100k": 63.9,
+        "lift": 1.37,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Grow older",
+            "year": 2021
+          },
+          {
+            "clue": "Grow long in the tooth",
+            "year": 2021
+          },
+          {
+            "clue": "Info on a dating profile",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "SPA",
+        "count": 20,
+        "length": 3,
+        "ratePer100k": 63.9,
+        "lift": 1.25,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Facial spot",
+            "year": 2021
+          },
+          {
+            "clue": "Day ___",
+            "year": 2021
+          },
+          {
+            "clue": "Many a resort on the Dead Sea",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "TOE",
+        "count": 19,
+        "length": 3,
+        "ratePer100k": 60.7,
+        "lift": 1.9,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Corn's place",
+            "year": 2021
+          },
+          {
+            "clue": "Low digit?",
+            "year": 2021
+          },
+          {
+            "clue": "Sticky part of a gecko",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ERE",
+        "count": 19,
+        "length": 3,
+        "ratePer100k": 60.7,
+        "lift": 0.89,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Old-fashioned preposition",
+            "year": 2021
+          },
+          {
+            "clue": "Lead-in to now",
+            "year": 2021
+          },
+          {
+            "clue": "\"I shall see thee, ___ I die, look pale with love\": \"Much Ado About Nothing\"",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ELS",
+        "count": 19,
+        "length": 3,
+        "ratePer100k": 60.7,
+        "lift": 1.6,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Chicago trains",
+            "year": 2021
+          },
+          {
+            "clue": "Chicago conveyances",
+            "year": 2021
+          },
+          {
+            "clue": "Hollow center?",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ARI",
+        "count": 19,
+        "length": 3,
+        "ratePer100k": 60.7,
+        "lift": 1.65,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "The Cardinals, on scoreboards",
+            "year": 2021
+          },
+          {
+            "clue": "Shapiro of NPR",
+            "year": 2021
+          },
+          {
+            "clue": "Diamondbacks, on scoreboards",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ASP",
+        "count": 19,
+        "length": 3,
+        "ratePer100k": 60.7,
+        "lift": 2.2,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Shakespeare's \"poor venomous fool\"",
+            "year": 2021
+          },
+          {
+            "clue": "Snake along the Nile",
+            "year": 2021
+          },
+          {
+            "clue": "Symbol of royalty in ancient Egypt",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ODE",
+        "count": 19,
+        "length": 3,
+        "ratePer100k": 60.7,
+        "lift": 1.16,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Bobbie Gentry's \"___ to Billie Joe\"",
+            "year": 2021
+          },
+          {
+            "clue": "Emerson's \"___ to Beauty\"",
+            "year": 2021
+          },
+          {
+            "clue": "Horace's \"Hymn to Mercury,\" for one",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ELSE",
+        "count": 18,
+        "length": 4,
+        "ratePer100k": 57.6,
+        "lift": 1.19,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "\"What ___ is new?\"",
+            "year": 2021
+          },
+          {
+            "clue": "\"What ___?\"",
+            "year": 2021
+          },
+          {
+            "clue": "Alternatively",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "EST",
+        "count": 18,
+        "length": 3,
+        "ratePer100k": 57.6,
+        "lift": 1.27,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Humorous suffix with \"most\" and \"best\"",
+            "year": 2021
+          },
+          {
+            "clue": "Body shop fig.",
+            "year": 2021
+          },
+          {
+            "clue": "The \"e\" of \"i.e.\"",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "END",
+        "count": 18,
+        "length": 3,
+        "ratePer100k": 57.6,
+        "lift": 1.21,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Be over",
+            "year": 2021
+          },
+          {
+            "clue": "Denouement",
+            "year": 2021
+          },
+          {
+            "clue": "Like-it-or-loathe-it bread piece",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "LEE",
+        "count": 18,
+        "length": 3,
+        "ratePer100k": 57.6,
+        "lift": 1.47,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Spike or Gypsy Rose",
+            "year": 2021
+          },
+          {
+            "clue": "Director Spike",
+            "year": 2021
+          },
+          {
+            "clue": "Big name in jeans",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "AREA",
+        "count": 18,
+        "length": 4,
+        "ratePer100k": 57.6,
+        "lift": 0.84,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Vicinity",
+            "year": 2021
+          },
+          {
+            "clue": "Calculus calculation",
+            "year": 2021
+          },
+          {
+            "clue": "Word with rest or play",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ART",
+        "count": 18,
+        "length": 3,
+        "ratePer100k": 57.6,
+        "lift": 1.47,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Linocuts and such",
+            "year": 2021
+          },
+          {
+            "clue": "Good name for a museum curator?",
+            "year": 2021
+          },
+          {
+            "clue": "Paintings and sculptures",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ALOE",
+        "count": 18,
+        "length": 4,
+        "ratePer100k": 57.6,
+        "lift": 1.11,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Ingredient in some topical gels",
+            "year": 2021
+          },
+          {
+            "clue": "Ingredient in many balms",
+            "year": 2021
+          },
+          {
+            "clue": "Gel ingredient",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "IRA",
+        "count": 18,
+        "length": 3,
+        "ratePer100k": 57.6,
+        "lift": 1.29,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "$$$ for old age",
+            "year": 2021
+          },
+          {
+            "clue": "Kaplan of indie rock's Yo La Tengo",
+            "year": 2021
+          },
+          {
+            "clue": "Glass of \"This American Life\"",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ADO",
+        "count": 18,
+        "length": 3,
+        "ratePer100k": 57.6,
+        "lift": 1.1,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Trouble",
+            "year": 2021
+          },
+          {
+            "clue": "Hurly-burly",
+            "year": 2021
+          },
+          {
+            "clue": "Kerfuffle",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "OLE",
+        "count": 18,
+        "length": 3,
+        "ratePer100k": 57.6,
+        "lift": 1.08,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "\"Bravo!\" relative",
+            "year": 2021
+          },
+          {
+            "clue": "Shout of support",
+            "year": 2021
+          },
+          {
+            "clue": "___ Miss of the N.C.A.A.",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "ANA",
+        "count": 17,
+        "length": 3,
+        "ratePer100k": 54.4,
+        "lift": 1.36,
+        "group": "3-letter",
+        "clues": [
+          {
+            "clue": "Actress Gasteyer of \"Saturday Night Live\" fame",
+            "year": 2021
+          },
+          {
+            "clue": "Actress de Armas",
+            "year": 2021
+          },
+          {
+            "clue": "Carrier to Japan",
+            "year": 2021
+          }
+        ]
+      },
+      {
+        "word": "IDLE",
+        "count": 17,
+        "length": 4,
+        "ratePer100k": 54.4,
+        "lift": 2.06,
+        "group": "4-letter",
+        "clues": [
+          {
+            "clue": "Not do anything",
+            "year": 2021
+          },
+          {
+            "clue": "Waiting for an assignment, maybe",
+            "year": 2021
+          },
+          {
+            "clue": "Keep an engine running without moving",
+            "year": 2021
+          }
+        ]
+      }
+    ]
+  },
+  "yearly": [
+    {
+      "year": 1993,
+      "decade": "1990s",
+      "avgWordLen": 4.745,
+      "avgClueLen": 15.25,
+      "totalEntries": 2271,
+      "topWord": "ARE",
+      "sampleClue": "\"___ you sure?\""
+    },
+    {
+      "year": 1994,
+      "decade": "1990s",
+      "avgWordLen": 4.75,
+      "avgClueLen": 14.97,
+      "totalEntries": 16920,
+      "topWord": "ERIE",
+      "sampleClue": "A Great Lake"
+    },
+    {
+      "year": 1995,
+      "decade": "1990s",
+      "avgWordLen": 4.762,
+      "avgClueLen": 15.22,
+      "totalEntries": 16838,
+      "topWord": "ENE",
+      "sampleClue": "Chemical ending"
+    },
+    {
+      "year": 1996,
+      "decade": "1990s",
+      "avgWordLen": 4.74,
+      "avgClueLen": 15.37,
+      "totalEntries": 16910,
+      "topWord": "ATE",
+      "sampleClue": "Had"
+    },
+    {
+      "year": 1997,
+      "decade": "1990s",
+      "avgWordLen": 4.767,
+      "avgClueLen": 15.92,
+      "totalEntries": 16871,
+      "topWord": "ERE",
+      "sampleClue": "Poetic preposition"
+    },
+    {
+      "year": 1998,
+      "decade": "1990s",
+      "avgWordLen": 4.721,
+      "avgClueLen": 15.99,
+      "totalEntries": 17009,
+      "topWord": "ALA",
+      "sampleClue": "___ mort (dispirited)"
+    },
+    {
+      "year": 1999,
+      "decade": "1990s",
+      "avgWordLen": 4.754,
+      "avgClueLen": 16.26,
+      "totalEntries": 17186,
+      "topWord": "ERA",
+      "sampleClue": "Koufax's was 2.76"
+    },
+    {
+      "year": 2000,
+      "decade": "2000s",
+      "avgWordLen": 4.764,
+      "avgClueLen": 16.43,
+      "totalEntries": 17047,
+      "topWord": "ERE",
+      "sampleClue": "Prior to"
+    },
+    {
+      "year": 2001,
+      "decade": "2000s",
+      "avgWordLen": 4.78,
+      "avgClueLen": 16.2,
+      "totalEntries": 16835,
+      "topWord": "AREA",
+      "sampleClue": "Expanse"
+    },
+    {
+      "year": 2002,
+      "decade": "2000s",
+      "avgWordLen": 4.775,
+      "avgClueLen": 16.46,
+      "totalEntries": 16927,
+      "topWord": "ERA",
+      "sampleClue": "Stat for Clemens"
+    },
+    {
+      "year": 2003,
+      "decade": "2000s",
+      "avgWordLen": 4.778,
+      "avgClueLen": 16.72,
+      "totalEntries": 17126,
+      "topWord": "ELI",
+      "sampleClue": "Yalie"
+    },
+    {
+      "year": 2004,
+      "decade": "2000s",
+      "avgWordLen": 4.753,
+      "avgClueLen": 16.74,
+      "totalEntries": 16998,
+      "topWord": "ERA",
+      "sampleClue": "Popular laundry detergent"
+    },
+    {
+      "year": 2005,
+      "decade": "2000s",
+      "avgWordLen": 4.78,
+      "avgClueLen": 17.08,
+      "totalEntries": 16859,
+      "topWord": "ERE",
+      "sampleClue": "Afore"
+    },
+    {
+      "year": 2006,
+      "decade": "2000s",
+      "avgWordLen": 4.81,
+      "avgClueLen": 17.6,
+      "totalEntries": 16918,
+      "topWord": "ESE",
+      "sampleClue": "Adelaide-to-Melbourne dir."
+    },
+    {
+      "year": 2007,
+      "decade": "2000s",
+      "avgWordLen": 4.795,
+      "avgClueLen": 18.18,
+      "totalEntries": 16835,
+      "topWord": "ELI",
+      "sampleClue": "Father of Hophni and Phinehas, in the Bible"
+    },
+    {
+      "year": 2008,
+      "decade": "2000s",
+      "avgWordLen": 4.801,
+      "avgClueLen": 19.01,
+      "totalEntries": 17130,
+      "topWord": "ERA",
+      "sampleClue": "Time worth remembering"
+    },
+    {
+      "year": 2009,
+      "decade": "2000s",
+      "avgWordLen": 4.804,
+      "avgClueLen": 19.48,
+      "totalEntries": 16907,
+      "topWord": "ERR",
+      "sampleClue": "Mess up"
+    },
+    {
+      "year": 2010,
+      "decade": "2010s",
+      "avgWordLen": 4.808,
+      "avgClueLen": 19.76,
+      "totalEntries": 16951,
+      "topWord": "SEE",
+      "sampleClue": "Envision"
+    },
+    {
+      "year": 2011,
+      "decade": "2010s",
+      "avgWordLen": 4.769,
+      "avgClueLen": 19.41,
+      "totalEntries": 16963,
+      "topWord": "ERA",
+      "sampleClue": "A pitcher should have a low one, in brief"
+    },
+    {
+      "year": 2012,
+      "decade": "2010s",
+      "avgWordLen": 4.846,
+      "avgClueLen": 19.28,
+      "totalEntries": 16960,
+      "topWord": "EROS",
+      "sampleClue": "Winged Greek god"
+    },
+    {
+      "year": 2013,
+      "decade": "2010s",
+      "avgWordLen": 4.841,
+      "avgClueLen": 19.58,
+      "totalEntries": 16786,
+      "topWord": "SPA",
+      "sampleClue": "Place to relax"
+    },
+    {
+      "year": 2014,
+      "decade": "2010s",
+      "avgWordLen": 4.805,
+      "avgClueLen": 19.91,
+      "totalEntries": 16896,
+      "topWord": "ORE",
+      "sampleClue": "Some slurry stuff"
+    },
+    {
+      "year": 2015,
+      "decade": "2010s",
+      "avgWordLen": 4.85,
+      "avgClueLen": 20.55,
+      "totalEntries": 16779,
+      "topWord": "ERA",
+      "sampleClue": "Long time"
+    },
+    {
+      "year": 2016,
+      "decade": "2010s",
+      "avgWordLen": 4.843,
+      "avgClueLen": 20.66,
+      "totalEntries": 16956,
+      "topWord": "ONE",
+      "sampleClue": "You, more formally"
+    },
+    {
+      "year": 2017,
+      "decade": "2010s",
+      "avgWordLen": 4.846,
+      "avgClueLen": 20.82,
+      "totalEntries": 16908,
+      "topWord": "EAR",
+      "sampleClue": "It may pop on a plane"
+    },
+    {
+      "year": 2018,
+      "decade": "2010s",
+      "avgWordLen": 4.859,
+      "avgClueLen": 21.02,
+      "totalEntries": 16597,
+      "topWord": "ERA",
+      "sampleClue": "Big time"
+    },
+    {
+      "year": 2019,
+      "decade": "2010s",
+      "avgWordLen": 4.835,
+      "avgClueLen": 21.57,
+      "totalEntries": 16858,
+      "topWord": "ERA",
+      "sampleClue": "Presidential time"
+    },
+    {
+      "year": 2020,
+      "decade": "2020s",
+      "avgWordLen": 4.827,
+      "avgClueLen": 21.96,
+      "totalEntries": 17015,
+      "topWord": "ETA",
+      "sampleClue": "Approx. when to get to the airport for a pickup"
+    },
+    {
+      "year": 2021,
+      "decade": "2020s",
+      "avgWordLen": 4.817,
+      "avgClueLen": 22.54,
+      "totalEntries": 14262,
+      "topWord": "ACE",
+      "sampleClue": "Card in a royal flush"
+    }
+  ],
+  "crosswordGrids": {
+    "All": {
+      "size": 10,
+      "words": [
+        {
+          "word": "EEL",
+          "count": 239,
+          "lift": 1.0,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "A pelican gulper is a type of one",
+              "year": 2021
+            },
+            {
+              "clue": "Fish that's poisonous unless cooked",
+              "year": 2021
+            },
+            {
+              "clue": "Conger, for one",
+              "year": 2021
+            }
+          ],
+          "row": 3,
+          "col": 4,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "word": "EAR",
+          "count": 241,
+          "lift": 1.0,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "Musician's asset",
+              "year": 2021
+            },
+            {
+              "clue": "Big part of a dachshund",
+              "year": 2021
+            },
+            {
+              "clue": "Musicianship",
+              "year": 2021
+            }
+          ],
+          "row": 3,
+          "col": 4,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "word": "ARE",
+          "count": 261,
+          "lift": 1.0,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "Exist",
+              "year": 2021
+            },
+            {
+              "clue": "Is after you?",
+              "year": 2021
+            },
+            {
+              "clue": "\"___ we having fun yet?\"",
+              "year": 2021
+            }
+          ],
+          "row": 4,
+          "col": 9,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "word": "ETA",
+          "count": 291,
+          "lift": 1.0,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "Greek \"H\"",
+              "year": 2021
+            },
+            {
+              "clue": "Travel guess, for short",
+              "year": 2021
+            },
+            {
+              "clue": "I ___ Pi (punny fraternity name)",
+              "year": 2021
+            }
+          ],
+          "row": 5,
+          "col": 1,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "word": "ERA",
+          "count": 363,
+          "lift": 1.0,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "Timeline segment",
+              "year": 2021
+            },
+            {
+              "clue": "The \"E\" in B.C.E.",
+              "year": 2021
+            },
+            {
+              "clue": "Constitutional measure passed in '72 but never ratified",
+              "year": 2021
+            }
+          ],
+          "row": 5,
+          "col": 3,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "word": "ERE",
+          "count": 322,
+          "lift": 1.0,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "Old-fashioned preposition",
+              "year": 2021
+            },
+            {
+              "clue": "Lead-in to now",
+              "year": 2021
+            },
+            {
+              "clue": "\"I shall see thee, ___ I die, look pale with love\": \"Much Ado About Nothing\"",
+              "year": 2021
+            }
+          ],
+          "row": 5,
+          "col": 3,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "word": "AREA",
+          "count": 323,
+          "lift": 1.0,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "Vicinity",
+              "year": 2021
+            },
+            {
+              "clue": "Calculus calculation",
+              "year": 2021
+            },
+            {
+              "clue": "Word with rest or play",
+              "year": 2021
+            }
+          ],
+          "row": 5,
+          "col": 5,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "word": "ERR",
+          "count": 277,
+          "lift": 1.0,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "Goof",
+              "year": 2021
+            },
+            {
+              "clue": "Mess up",
+              "year": 2021
+            },
+            {
+              "clue": "Confuse wasabi with guacamole, say",
+              "year": 2021
+            }
+          ],
+          "row": 5,
+          "col": 7,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "word": "ERIE",
+          "count": 279,
+          "lift": 1.0,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "People also known as the Cat Nation",
+              "year": 2021
+            },
+            {
+              "clue": "Lakeside city that's at one end of I-79",
+              "year": 2021
+            },
+            {
+              "clue": "Buffalo's lake",
+              "year": 2021
+            }
+          ],
+          "row": 5,
+          "col": 7,
+          "direction": "down",
+          "number": 6
+        },
+        {
+          "word": "ALE",
+          "count": 301,
+          "lift": 1.0,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "Pub brew",
+              "year": 2021
+            },
+            {
+              "clue": "Tap offering",
+              "year": 2021
+            },
+            {
+              "clue": "Drink in a tavern",
+              "year": 2021
+            }
+          ],
+          "row": 7,
+          "col": 1,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "word": "ELI",
+          "count": 302,
+          "lift": 1.0,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "Wearer of a \"Y\" sweatshirt",
+              "year": 2021
+            },
+            {
+              "clue": "One of football's Mannings",
+              "year": 2021
+            },
+            {
+              "clue": "Hebrew name meaning \"ascent\"",
+              "year": 2021
+            }
+          ],
+          "row": 7,
+          "col": 5,
+          "direction": "across",
+          "number": 8
+        }
+      ]
+    },
+    "1990s": {
+      "size": 10,
+      "words": [
+        {
+          "word": "MARY",
+          "count": 15,
+          "lift": 2.63,
+          "tag": "Era Signature",
+          "clues": [
+            {
+              "clue": "Name repeated in a nursery rhyme",
+              "year": 1999
+            },
+            {
+              "clue": "Pieta figure",
+              "year": 1999
+            },
+            {
+              "clue": "Creche figure",
+              "year": 1999
+            }
+          ],
+          "row": 4,
+          "col": 3,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "word": "ARAM",
+          "count": 17,
+          "lift": 2.87,
+          "tag": "Era Signature",
+          "clues": [
+            {
+              "clue": "Ancient Syria",
+              "year": 1998
+            },
+            {
+              "clue": "Composer Khachaturian",
+              "year": 1998
+            },
+            {
+              "clue": "Saroyan's \"My Name is ___\"",
+              "year": 1998
+            }
+          ],
+          "row": 5,
+          "col": 3,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "word": "AREA",
+          "count": 81,
+          "lift": 1.14,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "Domain",
+              "year": 1999
+            },
+            {
+              "clue": "Carpet layer's calculation",
+              "year": 1999
+            },
+            {
+              "clue": "Sphere",
+              "year": 1999
+            }
+          ],
+          "row": 5,
+          "col": 5,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "word": "STER",
+          "count": 33,
+          "lift": 2.46,
+          "tag": "Era Signature",
+          "clues": [
+            {
+              "clue": "Pun conclusion",
+              "year": 1999
+            },
+            {
+              "clue": "Song ender",
+              "year": 1999
+            },
+            {
+              "clue": "Road extension",
+              "year": 1999
+            }
+          ],
+          "row": 5,
+          "col": 8,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "word": "SYR",
+          "count": 18,
+          "lift": 2.21,
+          "tag": "Era Signature",
+          "clues": [
+            {
+              "clue": "Neighbor of Turk.",
+              "year": 1999
+            },
+            {
+              "clue": "Arab League member: Abbr.",
+              "year": 1998
+            },
+            {
+              "clue": "Neighbor of Isr.",
+              "year": 1998
+            }
+          ],
+          "row": 6,
+          "col": 1,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "word": "SPA",
+          "count": 67,
+          "lift": 1.26,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "Where one might take off on a vacation?",
+              "year": 1999
+            },
+            {
+              "clue": "Place to recuperate",
+              "year": 1999
+            },
+            {
+              "clue": "Losing ground?",
+              "year": 1999
+            }
+          ],
+          "row": 6,
+          "col": 1,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "word": "ERIE",
+          "count": 80,
+          "lift": 1.31,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "New York's ___ Canal",
+              "year": 1999
+            },
+            {
+              "clue": "Buffalo's lake",
+              "year": 1999
+            },
+            {
+              "clue": "New York's most populous upstate county",
+              "year": 1999
+            }
+          ],
+          "row": 7,
+          "col": 5,
+          "direction": "across",
+          "number": 6
+        }
+      ]
+    },
+    "2000s": {
+      "size": 10,
+      "words": [
+        {
+          "word": "LAUD",
+          "count": 18,
+          "lift": 1.8,
+          "tag": "Era Signature",
+          "clues": [
+            {
+              "clue": "Talk up",
+              "year": 2009
+            },
+            {
+              "clue": "Hail",
+              "year": 2009
+            },
+            {
+              "clue": "Extol",
+              "year": 2008
+            }
+          ],
+          "row": 0,
+          "col": 6,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "word": "NLER",
+          "count": 18,
+          "lift": 1.8,
+          "tag": "Era Signature",
+          "clues": [
+            {
+              "clue": "D-back, e.g.",
+              "year": 2009
+            },
+            {
+              "clue": "Member of the Brew Crew, e.g.",
+              "year": 2009
+            },
+            {
+              "clue": "Met, for one",
+              "year": 2009
+            }
+          ],
+          "row": 2,
+          "col": 1,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "word": "EYER",
+          "count": 16,
+          "lift": 2.13,
+          "tag": "Era Signature",
+          "clues": [
+            {
+              "clue": "Loupe user, say",
+              "year": 2009
+            },
+            {
+              "clue": "One who's \"just looking\"",
+              "year": 2009
+            },
+            {
+              "clue": "One making a visual assessment",
+              "year": 2008
+            }
+          ],
+          "row": 2,
+          "col": 3,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "word": "TREX",
+          "count": 20,
+          "lift": 1.86,
+          "tag": "Era Signature",
+          "clues": [
+            {
+              "clue": "Fearsome display at a natural history museum",
+              "year": 2009
+            },
+            {
+              "clue": "\"Jurassic Park\" giant, informally",
+              "year": 2008
+            },
+            {
+              "clue": "Fearsome dino",
+              "year": 2007
+            }
+          ],
+          "row": 2,
+          "col": 8,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "word": "ADAR",
+          "count": 18,
+          "lift": 1.93,
+          "tag": "Era Signature",
+          "clues": [
+            {
+              "clue": "Purim time",
+              "year": 2009
+            },
+            {
+              "clue": "Month in which Moses is said to have been born and died",
+              "year": 2008
+            },
+            {
+              "clue": "Time of Ta'anit Esther",
+              "year": 2008
+            }
+          ],
+          "row": 3,
+          "col": 5,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "word": "AREA",
+          "count": 124,
+          "lift": 1.07,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "Confines",
+              "year": 2009
+            },
+            {
+              "clue": "Department",
+              "year": 2009
+            },
+            {
+              "clue": "Word after gray or Bay",
+              "year": 2009
+            }
+          ],
+          "row": 3,
+          "col": 5,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "word": "ERE",
+          "count": 122,
+          "lift": 1.06,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "Before, to Byron",
+              "year": 2009
+            },
+            {
+              "clue": "Bard's before",
+              "year": 2009
+            },
+            {
+              "clue": "\"Able was I ___ I saw Elba\"",
+              "year": 2009
+            }
+          ],
+          "row": 4,
+          "col": 1,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "word": "ERIE",
+          "count": 100,
+          "lift": 1.0,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "Niagara River's source",
+              "year": 2009
+            },
+            {
+              "clue": "Buffalo's county",
+              "year": 2009
+            },
+            {
+              "clue": "Lake bordering four states",
+              "year": 2009
+            }
+          ],
+          "row": 4,
+          "col": 1,
+          "direction": "down",
+          "number": 6
+        },
+        {
+          "word": "RUER",
+          "count": 16,
+          "lift": 2.35,
+          "tag": "Era Signature",
+          "clues": [
+            {
+              "clue": "Regretful type",
+              "year": 2009
+            },
+            {
+              "clue": "Monday morning quarterback, maybe",
+              "year": 2009
+            },
+            {
+              "clue": "Penitent",
+              "year": 2009
+            }
+          ],
+          "row": 5,
+          "col": 3,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "word": "ETA",
+          "count": 100,
+          "lift": 0.96,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "Letter after Z",
+              "year": 2009
+            },
+            {
+              "clue": "Theta preceder",
+              "year": 2009
+            },
+            {
+              "clue": "Gate guess: Abbr.",
+              "year": 2009
+            }
+          ],
+          "row": 7,
+          "col": 1,
+          "direction": "across",
+          "number": 8
+        },
+        {
+          "word": "ALI",
+          "count": 97,
+          "lift": 1.02,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "Rubina ___ of \"Slumdog Millionaire\"",
+              "year": 2009
+            },
+            {
+              "clue": "2001 biopic",
+              "year": 2009
+            },
+            {
+              "clue": "Iranian supreme leader ___ Khamenei",
+              "year": 2009
+            }
+          ],
+          "row": 7,
+          "col": 3,
+          "direction": "down",
+          "number": 9
+        }
+      ]
+    },
+    "2010s": {
+      "size": 10,
+      "words": [
+        {
+          "word": "NCIS",
+          "count": 22,
+          "lift": 2.38,
+          "tag": "Era Signature",
+          "clues": [
+            {
+              "clue": "Franchise with a series set in New Orleans",
+              "year": 2019
+            },
+            {
+              "clue": "Police procedural beginning in 2003",
+              "year": 2018
+            },
+            {
+              "clue": "Spinoff of TV's \"JAG\"",
+              "year": 2018
+            }
+          ],
+          "row": 2,
+          "col": 6,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "word": "CGI",
+          "count": 16,
+          "lift": 2.36,
+          "tag": "Era Signature",
+          "clues": [
+            {
+              "clue": "Some Hollywood technology, for short",
+              "year": 2019
+            },
+            {
+              "clue": "Pixar specialty, in brief",
+              "year": 2019
+            },
+            {
+              "clue": "Some special FX",
+              "year": 2019
+            }
+          ],
+          "row": 3,
+          "col": 6,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "word": "IPAD",
+          "count": 30,
+          "lift": 2.34,
+          "tag": "Era Signature",
+          "clues": [
+            {
+              "clue": "___ Pro",
+              "year": 2019
+            },
+            {
+              "clue": "Modern replacement for a cash register",
+              "year": 2019
+            },
+            {
+              "clue": "Jobs announcement of 2010",
+              "year": 2018
+            }
+          ],
+          "row": 3,
+          "col": 8,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "word": "ESPYS",
+          "count": 20,
+          "lift": 2.67,
+          "tag": "Era Signature",
+          "clues": [
+            {
+              "clue": "Best Play and others",
+              "year": 2019
+            },
+            {
+              "clue": "Awards show for top athletes",
+              "year": 2018
+            },
+            {
+              "clue": "Some athletic awards",
+              "year": 2017
+            }
+          ],
+          "row": 5,
+          "col": 2,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "word": "ERA",
+          "count": 138,
+          "lift": 1.07,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "Presidential time",
+              "year": 2019
+            },
+            {
+              "clue": "Baseball stat that's better when it's lower",
+              "year": 2019
+            },
+            {
+              "clue": "Long stretch",
+              "year": 2019
+            }
+          ],
+          "row": 5,
+          "col": 2,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "word": "ERR",
+          "count": 95,
+          "lift": 0.96,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "Mess up",
+              "year": 2019
+            },
+            {
+              "clue": "Slip",
+              "year": 2019
+            },
+            {
+              "clue": "Slip up",
+              "year": 2019
+            }
+          ],
+          "row": 6,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "word": "ELI",
+          "count": 95,
+          "lift": 0.88,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "QB Manning",
+              "year": 2019
+            },
+            {
+              "clue": "Clockmaker ___ Terry",
+              "year": 2019
+            },
+            {
+              "clue": "Ivy League nickname",
+              "year": 2019
+            }
+          ],
+          "row": 6,
+          "col": 0,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "word": "ADO",
+          "count": 86,
+          "lift": 0.98,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "\"Without further ___ ...\"",
+              "year": 2019
+            },
+            {
+              "clue": "Clamor",
+              "year": 2019
+            },
+            {
+              "clue": "Big fuss",
+              "year": 2019
+            }
+          ],
+          "row": 6,
+          "col": 7,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "word": "ARIAL",
+          "count": 17,
+          "lift": 2.65,
+          "tag": "Era Signature",
+          "clues": [
+            {
+              "clue": "Standard Windows typeface",
+              "year": 2019
+            },
+            {
+              "clue": "Typeface alternative to Helvetica",
+              "year": 2019
+            },
+            {
+              "clue": "Sans-serif font choice",
+              "year": 2019
+            }
+          ],
+          "row": 7,
+          "col": 2,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "word": "ALE",
+          "count": 119,
+          "lift": 1.11,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "Steinful",
+              "year": 2019
+            },
+            {
+              "clue": "Order in a pub",
+              "year": 2019
+            },
+            {
+              "clue": "Middle-earth quaff",
+              "year": 2019
+            }
+          ],
+          "row": 7,
+          "col": 5,
+          "direction": "down",
+          "number": 8
+        },
+        {
+          "word": "ORE",
+          "count": 107,
+          "lift": 1.05,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "Metal from a mine",
+              "year": 2019
+            },
+            {
+              "clue": "You can dig it",
+              "year": 2019
+            },
+            {
+              "clue": "Carnotite, for example",
+              "year": 2019
+            }
+          ],
+          "row": 9,
+          "col": 3,
+          "direction": "across",
+          "number": 9
+        }
+      ]
+    },
+    "2020s": {
+      "size": 10,
+      "words": [
+        {
+          "word": "ARIA",
+          "count": 21,
+          "lift": 1.33,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "Opera solo",
+              "year": 2021
+            },
+            {
+              "clue": "Singer's time to shine",
+              "year": 2021
+            },
+            {
+              "clue": "\"O mio babbino caro,\" e.g.",
+              "year": 2021
+            }
+          ],
+          "row": 2,
+          "col": 6,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "word": "ACE",
+          "count": 22,
+          "lift": 1.46,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "Card in a royal flush",
+              "year": 2021
+            },
+            {
+              "clue": "Virtuoso",
+              "year": 2021
+            },
+            {
+              "clue": "King or queen topper",
+              "year": 2021
+            }
+          ],
+          "row": 2,
+          "col": 6,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "word": "ANTE",
+          "count": 21,
+          "lift": 1.39,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "Pot price",
+              "year": 2021
+            },
+            {
+              "clue": "Prefix with penultimate",
+              "year": 2021
+            },
+            {
+              "clue": "A jokester might say \"And the pot thickens\" after one",
+              "year": 2021
+            }
+          ],
+          "row": 2,
+          "col": 9,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "word": "EEL",
+          "count": 22,
+          "lift": 1.39,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "A pelican gulper is a type of one",
+              "year": 2021
+            },
+            {
+              "clue": "Fish that's poisonous unless cooked",
+              "year": 2021
+            },
+            {
+              "clue": "Conger, for one",
+              "year": 2021
+            }
+          ],
+          "row": 3,
+          "col": 2,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "word": "ENOKI",
+          "count": 7,
+          "lift": 7.57,
+          "tag": "Era Signature",
+          "clues": [
+            {
+              "clue": "Mushroom eaten with udon",
+              "year": 2021
+            },
+            {
+              "clue": "Long-stemmed mushroom",
+              "year": 2021
+            },
+            {
+              "clue": "Miso soup mushroom",
+              "year": 2020
+            }
+          ],
+          "row": 3,
+          "col": 3,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "word": "SEE",
+          "count": 22,
+          "lift": 1.53,
+          "tag": "Crossword Staple",
+          "clues": [
+            {
+              "clue": "Realize",
+              "year": 2021
+            },
+            {
+              "clue": "\"Get what I'm saying?\"",
+              "year": 2021
+            },
+            {
+              "clue": "Observe",
+              "year": 2021
+            }
+          ],
+          "row": 4,
+          "col": 5,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "word": "SIA",
+          "count": 7,
+          "lift": 10.6,
+          "tag": "Era Signature",
+          "clues": [
+            {
+              "clue": "One-named singer with the 2014 #1 album \"1000 Forms of Fear\"",
+              "year": 2021
+            },
+            {
+              "clue": "\"Cheap Thrills\" pop star",
+              "year": 2021
+            },
+            {
+              "clue": "Singer with the 2016 platinum album \"This Is Acting\"",
+              "year": 2021
+            }
+          ],
+          "row": 4,
+          "col": 5,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "word": "OPI",
+          "count": 6,
+          "lift": 11.35,
+          "tag": "Era Signature",
+          "clues": [
+            {
+              "clue": "Big name in nail polish",
+              "year": 2021
+            },
+            {
+              "clue": "Nail polish brand",
+              "year": 2021
+            },
+            {
+              "clue": "Brand of nail polish",
+              "year": 2020
+            }
+          ],
+          "row": 5,
+          "col": 3,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "word": "ADHD",
+          "count": 6,
+          "lift": 9.08,
+          "tag": "Era Signature",
+          "clues": [
+            {
+              "clue": "Condition that fidget tools can help with, for short",
+              "year": 2021
+            },
+            {
+              "clue": "Focus problem, for short",
+              "year": 2021
+            },
+            {
+              "clue": "Condition treated by Adderall, for short",
+              "year": 2021
+            }
+          ],
+          "row": 6,
+          "col": 5,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "word": "SIRI",
+          "count": 10,
+          "lift": 5.41,
+          "tag": "Era Signature",
+          "clues": [
+            {
+              "clue": "Who's talking on the phone?",
+              "year": 2021
+            },
+            {
+              "clue": "Assistant with a goofy beatboxing routine (just ask)",
+              "year": 2021
+            },
+            {
+              "clue": "Rival of Alexa",
+              "year": 2021
+            }
+          ],
+          "row": 7,
+          "col": 0,
+          "direction": "across",
+          "number": 8
+        },
+        {
+          "word": "IPA",
+          "count": 10,
+          "lift": 5.41,
+          "tag": "Era Signature",
+          "clues": [
+            {
+              "clue": "Hoppy quaff, in brief",
+              "year": 2021
+            },
+            {
+              "clue": "Letters at a bar",
+              "year": 2021
+            },
+            {
+              "clue": "Brewery letters",
+              "year": 2021
+            }
+          ],
+          "row": 7,
+          "col": 1,
+          "direction": "down",
+          "number": 9
+        }
+      ]
+    }
+  }
+}

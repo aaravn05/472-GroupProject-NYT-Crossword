@@ -1,0 +1,248 @@
+:root {
+  --bg-paper: #f6f4f0;
+  --bg-card: #ffffff;
+  --ink-black: #181818;
+  --ink-muted: #5a5751;
+  --border-rule: #d8d3c8;
+  --accent-rust: #c85a32;
+  --accent-dark: #2c2623;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Source Serif 4', Georgia, serif;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-paper);
+  color: var(--ink-black);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Editorial Masthead */
+header {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 36px 28px 20px;
+  border-bottom: 3px double var(--ink-black);
+}
+
+.kicker {
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--accent-rust);
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+header h1 {
+  font-family: 'Libre Baskerville', serif;
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.4px;
+  color: var(--ink-black);
+}
+
+.byline-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-rule);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13px;
+  color: var(--ink-muted);
+}
+
+/* Minimalist Filter Bar */
+.controls-bar {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 12px 28px;
+  border-bottom: 1px solid var(--border-rule);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13px;
+  background-color: #efece6;
+}
+
+.filter-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+input[type="range"] {
+  accent-color: var(--accent-rust);
+  cursor: pointer;
+}
+
+.period-pill {
+  font-family: 'Space Mono', monospace;
+  font-size: 12px;
+  background: var(--ink-black);
+  color: #fff;
+  padding: 2px 8px;
+}
+
+.btn-reset {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  background: transparent;
+  border: 1px solid var(--ink-black);
+  color: var(--ink-black);
+  padding: 5px 12px;
+  cursor: pointer;
+}
+
+/* Main Content Layout */
+.container {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 36px;
+  max-width: 1240px;
+  margin: 32px auto 60px;
+  padding: 0 28px;
+  align-items: start;
+}
+
+/* Left Scrollytelling Narrative Column */
+.story-column {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.step {
+  padding: 18px 20px;
+  border-left: 2px solid var(--border-rule);
+  background: transparent;
+  transition: all 0.2s ease;
+}
+
+.step.active {
+  border-left: 3px solid var(--accent-rust);
+  background: var(--bg-card);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.step-num {
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+  color: var(--accent-rust);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.step h3 {
+  font-family: 'Libre Baskerville', serif;
+  margin: 0 0 10px;
+  font-size: 17px;
+  line-height: 1.35;
+  color: var(--ink-black);
+}
+
+.step p {
+  margin: 0 0 10px;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #383531;
+}
+
+.step p:last-child {
+  margin-bottom: 0;
+}
+
+/* Right Visualization Grid */
+.vis-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.chart-card {
+  background: var(--bg-card);
+  border: 1px solid var(--ink-black);
+  padding: 20px 22px;
+  box-shadow: 4px 4px 0px rgba(24, 24, 24, 0.08);
+}
+
+.chart-card h4 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  margin: 0 0 4px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink-black);
+}
+
+.chart-card .subtitle {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  margin: 0 0 16px;
+  font-size: 12px;
+  color: var(--ink-muted);
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.axis text {
+  font-family: 'Space Mono', monospace;
+  font-size: 10.5px;
+  fill: #333;
+}
+
+.axis path,
+.axis line {
+  stroke: #bbb;
+}
+
+/* Shared Interactive Tooltip */
+.tooltip {
+  position: fixed;
+  pointer-events: none;
+  opacity: 0;
+  background: var(--ink-black);
+  color: #f6f4f0;
+  padding: 10px 13px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12px;
+  line-height: 1.45;
+  max-width: 260px;
+  border: 1px solid var(--accent-rust);
+  box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.18);
+  z-index: 1000;
+  transition: opacity 0.12s ease;
+}
+
+.tooltip .tt-title {
+  font-family: 'Space Mono', monospace;
+  font-weight: 700;
+  color: #f2a679;
+  margin-bottom: 4px;
+  font-size: 12px;
+}
+
+.btn-reset:hover {
+  background: var(--ink-black);
+  color: #fff;
+}
+
+/* Subtle Gridlines for Connected Scatterplot */
+.grid-line line {
+  stroke: #e6e2d8;
+  stroke-dasharray: 2, 2;
+}
+
+.grid-line path {
+  stroke-width: 0;
+}
